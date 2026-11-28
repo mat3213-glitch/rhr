@@ -1,0 +1,52 @@
+[
+  {
+    "type": "ai_wrapper",
+    "what": "Open-source AI agent app Rakazo (Grok Bot alternative) grew from $120 to $5k+ MRR in under a month after proper monetization. Hosted plans start at $15/mo or $12/year; free self-host/BYOK option. Founder aiming for $100k ARR by year-end. ~9.8k GitHub stars.",
+    "why_us": "Proven rapid monetization of open-source AI agent with strong distribution via GitHub/PH. Validates demand for affordable, controllable AI teammates vs proprietary bots. High engagement on announcement (156 likes).",
+    "revenue": "$5k MRR (from $120 in ~4 weeks)",
+    "source_link": "https://x.com/elie2222/status/2125883213851857148",
+    "source_platform": "x",
+    "engagement": "156 likes, 35 replies",
+    "score": 85
+  },
+  {
+    "type": "demand_gap",
+    "what": "Users on G2 complain heavily about Runway AI video generation: 'total waste of money', expensive credits, poor/unusable outputs, insufficient credits for experimentation. Multiple 0-star reviews citing high cost and bad results. Similar complaints for Vizard (expensive for creators) and Similarweb/BuiltWith (monopoly pricing, limited data for SMBs).",
+    "why_us": "Clear pain with willingness to pay for better/cheaper AI video or analytics tools. High volume of 'expensive' and 'waste of money' mentions. Opportunity for micro-SaaS or open alternatives with transparent pricing.",
+    "revenue": null,
+    "source_link": "https://www.g2.com/products/runway-2022-01-04/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "Multiple low-star reviews mentioning expensive/waste",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "HN/DEV analysis: Top requested unbuilt tool is sandboxing and permission controls for AI coding agents (11 people asked). Developers want hard limits on files/shell, approval gates. Other recurring: privacy-first/local tools, better HN power-user features. Still Unbuilt list shows persistent asks for ownership/privacy over AI hype.",
+    "why_us": "Repeated demand across years on HN for agent safety and local/privacy tools. High signal from 'I'd pay' language. Aligns with subscription fatigue and anti-cloud trends.",
+    "revenue": null,
+    "source_link": "https://dev.to/hnidearadar/i-had-ai-read-4400-hacker-news-posts-these-are-the-10-tools-people-most-want-built-15h4",
+    "source_platform": "other",
+    "engagement": "Analysis of 4400 HN posts, 11+ specific asks",
+    "score": 70
+  },
+  {
+    "type": "revenue_report",
+    "what": "SaaS founder Simon Høiberg self-hosted and cut AWS bill from $7,800/mo to $68 + ~$300 Hetzner. Savings redirected to AI tools (Anthropic etc.). Runs 7-figure portfolio including FeedHive.",
+    "why_us": "Concrete cost-saving signal for self-hosting/infra optimization. High relevance for AI-heavy SaaS facing rising cloud+AI bills. Shows willingness to switch for savings.",
+    "revenue": "Saved ~$7,400/mo on hosting",
+    "source_link": "https://www.indiehackers.com/post/numbers/a-saas-founder-self-hosted-and-cut-his-aws-bill-from-7-800-to-68-a-month-5J7ENJrF8RHqJYp4jqTD",
+    "source_platform": "other",
+    "engagement": "Detailed numbers shared",
+    "score": 68
+  },
+  {
+    "type": "demand_gap",
+    "what": "Analysis of 'I wish there was an app' posts (Om Patel): Productivity has volume but education/self-improvement + finance show highest willingness to pay. ADHD communities produce detailed feature requests. Strong anti-cloud/subscription fatigue signal (~7% want offline/local/privacy-first). Desktop/minimalist tools high intent despite low volume.",
+    "why_us": "Data-backed demand gaps with pay intent. Prioritizes niches with money (finance, ADHD, education) over pure volume. Useful for micro-SaaS ideation.",
+    "revenue": null,
+    "source_link": "https://x.com/om_patel5/status/2010166793487163890",
+    "source_platform": "x",
+    "engagement": "209 likes, 308 bookmarks",
+    "score": 72
+  }
+]

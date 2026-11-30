@@ -1,0 +1,72 @@
+[
+  {
+    "type": "revenue_report",
+    "what": "Indie founder Eric Djavid launched 2 apps in 2026 and crossed $1,500 MRR (Lewis ~$1,156/m, BlablaFrench ~$312/m, plus other bets).",
+    "why_us": "Concrete proof of micro-SaaS viability with public numbers; shows solo builders can hit meaningful MRR quickly with focused apps.",
+    "revenue": "$1,500 MRR",
+    "source_link": "https://x.com/ericdjav/status/2127047092535271478",
+    "source_platform": "x",
+    "engagement": "RT with media, related posts have hundreds of likes",
+    "score": 78
+  },
+  {
+    "type": "revenue_report",
+    "what": "Mohamed Bashir's bedroom-started SaaS just hit ~$900-918 MRR from 72 active subscriptions (Nov 30). Goal was $500 by 2027.",
+    "why_us": "Fresh micro-SaaS revenue signal with exact sub count; validates small idea + early payments before polish.",
+    "revenue": "$918 MRR (72 subs)",
+    "source_link": "https://x.com/Ekramhossen48/status/2127406522476978266",
+    "source_platform": "x",
+    "engagement": "Low likes but specific numbers and TrustMRR screenshot",
+    "score": 72
+  },
+  {
+    "type": "revenue_report",
+    "what": "Matt Anderson hit $10k MRR on a project started Dec 2025, primarily via SEO. Second time reaching this milestone; targeting $25k next.",
+    "why_us": "High-engagement public revenue update showing SEO-driven growth to solid MRR in under a year.",
+    "revenue": "$10,000 MRR",
+    "source_link": "https://x.com/LeadGenMatt/status/2124643756511006879",
+    "source_platform": "x",
+    "engagement": "266 likes, 117 replies, 73 bookmarks",
+    "score": 85
+  },
+  {
+    "type": "demand_gap",
+    "what": "No clear market leader in gym management software. Recurring complaints about Mindbody: expensive, too complicated, clunky backend, hard to leave. Opportunity for simpler, affordable alternative for small gyms/yoga/martial arts.",
+    "why_us": "Persistent pain in a large vertical (global gyms); AI-native or lighter tools could disrupt (e.g. ClawdGym mentions).",
+    "revenue": "",
+    "source_link": "https://x.com/_abhyshrma/status/2127316608163213463",
+    "source_platform": "x",
+    "engagement": "Low on single post, but corroborated by older discussions and Reddit sentiment mentions",
+    "score": 68
+  },
+  {
+    "type": "demand_gap",
+    "what": "Gamma.app (AI presentation tool) has terrible Trustpilot ratings (~1.6/5). Users complain AI ignores instructions, inconsistent results, auto-renewal issues, features stop working, poor support. Many say it's a waste of money.",
+    "why_us": "Clear product failure in hot AI category; opportunity for more reliable, instruction-following AI presentation or design tool.",
+    "revenue": "",
+    "source_link": "https://www.trustpilot.com/review/gamma.app",
+    "source_platform": "trustpilot",
+    "engagement": "125+ reviews, majority negative, recent complaints Nov 2026",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "Analysis of 4,122 forum posts: top reasons people seek alternatives to existing software are missing features (39%), price (27%), reliability (12%). Most leave because tools don't do what they need.",
+    "why_us": "Quantitative signal on demand gaps; prioritizes feature completeness over pure price competition.",
+    "revenue": "",
+    "source_link": "https://x.com/buildwithdk/status/2125967826406330510",
+    "source_platform": "x",
+    "engagement": "5 likes but data-driven insight",
+    "score": 65
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Indie stats show AI products jumped from 8% to 38% of launches since 2023. Among reporting makers, median revenue $24k/mo, 23% make $100k+/mo (survivorship bias noted).",
+    "why_us": "Confirms AI micro-SaaS wave with real (if self-reported) revenue distribution.",
+    "revenue": "Median $24k/mo among reporters",
+    "source_link": "https://x.com/builtwithrubel/status/2126510953118544051",
+    "source_platform": "x",
+    "engagement": "Low, but aggregates public data",
+    "score": 62
+  }
+]

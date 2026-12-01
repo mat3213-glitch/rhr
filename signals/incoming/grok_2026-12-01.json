@@ -1,0 +1,92 @@
+[
+  {
+    "type": "revenue_report",
+    "what": "Postiz (agentic social media scheduler) hit ~$503k MRR in Nov 2026, up from $17k at start of year. Founder Nevo David shared Stripe-verified numbers and growth via creators.",
+    "why_us": "High-growth open-source SaaS with proven distribution via content and agents. Validates AI-enhanced social tools market.",
+    "revenue": "$503k MRR",
+    "source_link": "https://x.com/wickedguro/status/2127734645286707423",
+    "source_platform": "x",
+    "engagement": "174 likes, 296 bookmarks, 9.9k views",
+    "score": 92
+  },
+  {
+    "type": "revenue_report",
+    "what": "Florian Darroman: main SaaS hit $30k MRR, second product $1k MRR in 3 weeks after shipping. From $0 previous attempts to this in ~1 year.",
+    "why_us": "Real indie path from zero to multi-product revenue. Shows speed of shipping AI/SaaS in 2026.",
+    "revenue": "$30k + $1k MRR",
+    "source_link": "https://x.com/floriandarroman/status/2127720026895798712",
+    "source_platform": "x",
+    "engagement": "26 likes, 13 replies",
+    "score": 78
+  },
+  {
+    "type": "revenue_report",
+    "what": "Sequenzy hit 100k ARR (second time), recovered from 5k to 8.5k MRR after firing biggest customer and focusing on churn.",
+    "why_us": "Email SaaS resilience story. BFCM boost and product focus over pure growth.",
+    "revenue": "~100k ARR / ~8.5k MRR",
+    "source_link": "https://x.com/nikpolale/status/2127710753742344299",
+    "source_platform": "x",
+    "engagement": "73 likes, 35 replies",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "Users' agents are removing Vercel, Sentry, Mixpanel, PostHog from stacks because features are behind expensive Enterprise plans or missing. Cheaper/faster to build custom replacements with agents.",
+    "why_us": "Clear signal that AI agents make custom tools viable, creating opportunity for agent-native infrastructure or modular replacements for core SaaS.",
+    "revenue": "",
+    "source_link": "https://x.com/phuctm97/status/2127730410960658743",
+    "source_platform": "x",
+    "engagement": "96 likes, 33 replies, 24k views",
+    "score": 85
+  },
+  {
+    "type": "demand_gap",
+    "what": "Gamma.app (AI presentation tool) has terrible Trustpilot ratings: inconsistent AI, ignores instructions, poor output, auto-renewal issues. Users call it worst AI and waste of money.",
+    "why_us": "Strong pain in AI presentation/slide generation. Opportunity for reliable, instruction-following alternative.",
+    "revenue": "",
+    "source_link": "https://www.trustpilot.com/review/gamma.app",
+    "source_platform": "trustpilot",
+    "engagement": "125 reviews, mostly 1-star",
+    "score": 80
+  },
+  {
+    "type": "demand_gap",
+    "what": "Someone should build a tool that shows the full source video + transcript next to every viral clip, to reveal actual context without bias.",
+    "why_us": "Media literacy / fact-checking demand amid viral clips. Potential AI-powered verification tool.",
+    "revenue": "",
+    "source_link": "https://x.com/Ilkinmamadov_/status/2127640878286028936",
+    "source_platform": "x",
+    "engagement": "3 likes (low, but clear ask)",
+    "score": 65
+  },
+  {
+    "type": "demand_gap",
+    "what": "App to export stickers across platforms (WhatsApp, Snap, TikTok). Users frustrated that stickers are siloed.",
+    "why_us": "Cross-platform content portability pain. Simple utility with clear willingness.",
+    "revenue": "",
+    "source_link": "https://x.com/ife_nkiri/status/2127735560773255384",
+    "source_platform": "x",
+    "engagement": "1 like, 1 repost",
+    "score": 62
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Prompt Generator soft launch: 76 sign-ups, 8 lifetime sales at $149 (~$1.2k), from directories and own audience. No monthly subs yet.",
+    "why_us": "Micro AI SaaS numbers from real soft launch. Shows directories + own list work better than ads.",
+    "revenue": "~$1.2k one-time",
+    "source_link": "https://nicklaunches.com/blog/how-to-start-an-ai-saas-2027/",
+    "source_platform": "other",
+    "engagement": "",
+    "score": 70
+  },
+  {
+    "type": "automation",
+    "what": "Telegram bot that turns product photo into UGC-style video ad via AI agents (scene planning, person holding product, stitching).",
+    "why_us": "Automation for ad creative. No revenue shared but clear workflow productizable as bot/SaaS.",
+    "revenue": "",
+    "source_link": "https://x.com/iqtauhid/status/2127553339449643249",
+    "source_platform": "x",
+    "engagement": "0 likes",
+    "score": 60
+  }
+]

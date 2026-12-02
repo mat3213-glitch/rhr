@@ -1,0 +1,62 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "AI tool for first-pass analysis of scientific papers and books: extract one-line main claim, 3-5 key numbers the result rests on, flag limits authors themselves list, draft 5 non-expert questions. Podcast host spends 8h per guest on this.",
+    "why_us": "Explicit willingness to pay $49/mo, concrete structured output requested (numbers first, not buried summaries). Repeatable pain for researchers, hosts, journalists reading many papers.",
+    "revenue": "$49/mo potential",
+    "source_link": "https://x.com/Briankeating/status/2127462158976086019",
+    "source_platform": "x",
+    "engagement": "36 likes, 12 replies, 10 bookmarks, 3.4k views",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "App for gay friendships and in-person hangouts with like-minded people, specifically to help those with social anxiety meet offline.",
+    "why_us": "Niche social need with 68 likes. Existing dating apps don't serve friendship/hangout use case well for this group.",
+    "revenue": "",
+    "source_link": "https://x.com/GhoshSamyak/status/2127018495343046897",
+    "source_platform": "x",
+    "engagement": "68 likes, 15 replies, 4.3k views",
+    "score": 65
+  },
+  {
+    "type": "demand_gap",
+    "what": "App where users can send distress/venting messages that are not meant to be heard or responded to — just to get the feeling out. Mental health focused.",
+    "why_us": "97 likes on emotional pain point. Low-friction, private venting without social pressure of real communication.",
+    "revenue": "",
+    "source_link": "https://x.com/kichwa_mbaaya/status/2124747784850997454",
+    "source_platform": "x",
+    "engagement": "97 likes, 25 replies",
+    "score": 68
+  },
+  {
+    "type": "revenue_report",
+    "what": "Postiz (open-source AI social media scheduler) grew from ~$17k MRR in Jan 2026 to ~$498k MRR by early Dec 2026. Solo founder, no VC, in crowded category.",
+    "why_us": "Verified high-growth AI SaaS via TrustMRR/Stripe. Shows open-source + AI agents can scale massively. Useful benchmark for RHR ideas.",
+    "revenue": "$498000/mo",
+    "source_link": "https://theaireceipts.com/leaderboard/",
+    "source_platform": "other",
+    "engagement": "Verified payment data, public leaderboard",
+    "score": 85
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Indie developer running three AI API wrappers (rate limiting/caching for GPT/Claude, auto model routing, output filtering) generating $4,200 MRR after 9 months. Total costs ~$214/mo.",
+    "why_us": "Concrete micro-SaaS numbers on thin AI wrappers that add infrastructure value. Low overhead, high margin example.",
+    "revenue": "$4200/mo",
+    "source_link": "https://dev.to/hopkins_jesse_cdb68cfa22c/how-i-make-4200month-with-ai-api-wrappers-complete-breakdown-no-bs-149p",
+    "source_platform": "other",
+    "engagement": "Public breakdown post",
+    "score": 70
+  },
+  {
+    "type": "demand_gap",
+    "what": "Optimal Workshop (UX research: tree testing, card sorting) users complaining about ~800% price hike (e.g. nonprofit/educational from $2k to $16k/year) and switch from per-seat to per-test licensing that punishes frequent small studies. Multiple reviewers say they will not renew and are researching alternatives.",
+    "why_us": "Paying enterprise/SMB customers with proven willingness to spend on UX tools, now actively looking for cheaper alternatives that still deliver good visualizations. Clear displacement opportunity.",
+    "revenue": "Potential from users leaving $2k–$16k/year plans",
+    "source_link": "https://www.g2.com/products/optimal-optimal/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "Multiple detailed negative reviews on pricing (4+ mentions of expensive/price hike)",
+    "score": 75
+  }
+]

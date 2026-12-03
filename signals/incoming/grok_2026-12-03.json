@@ -1,0 +1,82 @@
+[
+  {
+    "type": "revenue_report",
+    "what": "Postiz (open-source agentic social media scheduler) hit ~$504k MRR / $6M ARR in Nov 2026, up from $17k MRR in Jan. Growth via AI app directories (ChatGPT, Claude, Grok Bot), influencer marketing (~$30k/mo), self-hosting option.",
+    "why_us": "Proven micro-SaaS scaling in crowded category via distribution hacks inside AI tools; bootstrapped, high engagement on founder posts.",
+    "revenue": "$504k MRR / ~$6M ARR",
+    "source_link": "https://x.com/wickedguro/status/2128458618349760786",
+    "source_platform": "x",
+    "engagement": "219 likes, 345 bookmarks, 19k views",
+    "score": 92
+  },
+  {
+    "type": "revenue_report",
+    "what": "Lark (AI-native OS for distributors, YC F26) went from $0 to $21k MRR ($252k ARR) in 8 weeks post-launch. 104% MoM growth. AI agents for coordination in logistics/supply chain.",
+    "why_us": "Fast ramp in vertical AI OS for traditional industries still on spreadsheets/emails; YC validation.",
+    "revenue": "$21k MRR / $252k ARR in 8 weeks",
+    "source_link": "https://www.arr.club/signal/lark-went-from-0-to-252k-arr-in-eight-weeks",
+    "source_platform": "other",
+    "engagement": "Recent ARR Club signal",
+    "score": 88
+  },
+  {
+    "type": "revenue_report",
+    "what": "Supermetrics new AI products hit ~$15M ARR in 6 months, mostly from new customers. Distribution via AI chats recommending the connector.",
+    "why_us": "Shows AI-native product lines can scale rapidly when embedded in existing AI tools users already use.",
+    "revenue": "$15M ARR in 6 months",
+    "source_link": "https://www.arr.club/signal/supermetrics-new-ai-products-hit-15m-in-arr-in-six-months",
+    "source_platform": "other",
+    "engagement": "ARR Club report",
+    "score": 85
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Postiz as AI-powered social scheduler with agentic features, open-source, growing via listings in AI directories.",
+    "why_us": "Template for AI wrappers that leverage distribution inside LLMs/chatbots rather than traditional SEO/ads.",
+    "revenue": "$504k MRR",
+    "source_link": "https://www.indiehackers.com/post/numbers/a-social-media-scheduler-says-its-mrr-went-from-17k-to-about-500k-in-2026-EDsJvYke2SgdbnIPDzdR",
+    "source_platform": "other",
+    "engagement": "Indie Hackers coverage",
+    "score": 80
+  },
+  {
+    "type": "demand_gap",
+    "what": "Wish for an app specifically for gay friendships: meet like-minded people and hang out IRL, especially for those with social anxiety. Existing dating apps don't fit.",
+    "why_us": "Niche social app demand with 68 likes; underserved community beyond dating.",
+    "revenue": "Potential paid social/subscription",
+    "source_link": "https://x.com/GhoshSamyak/status/2127018495343046897",
+    "source_platform": "x",
+    "engagement": "68 likes, 15 replies, 4k views",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "Strong demand for offline-first / local-only / privacy-focused alternatives to cloud productivity tools. ~7% of 'I wish there was an app' Reddit posts (640+) specifically request this due to subscription fatigue.",
+    "why_us": "Recurring theme across large analysis of 9k+ posts; high willingness for non-subscription or self-hosted options.",
+    "revenue": "One-time or low-sub local tools",
+    "source_link": "https://www.reddit.com/r/SaaS/comments/1nzjnti/",
+    "source_platform": "other",
+    "engagement": "Reddit analysis, hundreds of votes on related threads",
+    "score": 78
+  },
+  {
+    "type": "revenue_report",
+    "what": "Dataford (SQL questions tool) hit $44,530 Stripe-verified revenue in November 2026, starting from 30 questions.",
+    "why_us": "Niche AI/education tool with rapid monetization proof.",
+    "revenue": "$44.5k in Nov 2026",
+    "source_link": "https://x.com/MakerGainCom/status/2128461624822669347",
+    "source_platform": "x",
+    "engagement": "MakerGain Gazette issue",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Users complaining about lack of mobile app for Cognition (Devin AI coding agent); ready to switch from other tools if available.",
+    "why_us": "High-intent from power users of AI coding tools; mobile gap in popular product.",
+    "revenue": "Potential for companion mobile client",
+    "source_link": "https://x.com/anthonyyim/status/2123207594424828133",
+    "source_platform": "x",
+    "engagement": "47 likes, 9 replies",
+    "score": 68
+  }
+]

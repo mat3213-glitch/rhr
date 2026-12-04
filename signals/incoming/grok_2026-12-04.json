@@ -1,0 +1,62 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Viral lists of open-source self-hosted alternatives to popular SaaS (Notion, Slack, Vercel, Superhuman, Ahrefs, etc.) highlight strong demand for cheaper, privacy-focused, or feature-complete replacements without subscription fatigue.",
+    "why_us": "Repeated high-engagement posts (dozens to thousands of likes) show recurring pain of expensive enterprise plans locking features; opportunity for focused micro-SaaS, AI wrappers, or OSS monetization.",
+    "revenue": "Existing OSS alts reported making millions; high willingness to pay for better UX or specific missing features",
+    "source_link": "https://x.com/elie2222/status/2127806356417605880",
+    "source_platform": "x",
+    "engagement": "87 likes, 115 bookmarks, 5949 views",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "Browser extension idea that detects impending SaaS purchases, searches GitHub for free alternatives, compares needed features, and estimates cost/time to build a personal version with Claude/Codex.",
+    "why_us": "Direct expression of subscription fatigue and desire for automated discovery of free/self-hostable options; high potential for AI-powered productivity tool.",
+    "revenue": "",
+    "source_link": "https://x.com/sonuv_dev/status/2128373891395469479",
+    "source_platform": "x",
+    "engagement": "2 likes, 1280 views",
+    "score": 62
+  },
+  {
+    "type": "revenue_report",
+    "what": "Indie founder reports hitting $30k MRR with primary SaaS, $1k MRR with second product just 3 weeks after shipping; previously took a year to first significant revenue.",
+    "why_us": "Concrete proof of rapid iteration and multi-product growth possible for solo/indie builders in 2026; validates speed to revenue.",
+    "revenue": "$30k MRR primary, $1k MRR secondary",
+    "source_link": "https://x.com/floriandarroman/status/2127720026895798712",
+    "source_platform": "x",
+    "engagement": "51 likes, 12 bookmarks, 2410 views",
+    "score": 72
+  },
+  {
+    "type": "defi_yield",
+    "what": "AxiomExchange Solana trading terminal achieved $160M+ annualized revenue run-rate in under 3 months, $802M cumulative fees, $13.34M fees in trailing 30 days (retaining ~$6.27M after payouts) by unifying fragmented memecoin workflow into one fast screen.",
+    "why_us": "Exemplifies high-monetization opportunity in compressing painful multi-tab workflows into superior UX; pure fee-based model with no token, lean team.",
+    "revenue": "$160M ARR, ~$13M/30d fees",
+    "source_link": "https://x.com/Memecoin_Space/status/2128852641082155200",
+    "source_platform": "x",
+    "engagement": "4 likes on recent post, high views on related",
+    "score": 85
+  },
+  {
+    "type": "demand_gap",
+    "what": "Complaint about lack of good observability and error reporting tools; user frustrated enough to joke about extreme measures.",
+    "why_us": "Clear pain in developer tooling; opportunity for simpler, more affordable or better UX observability solution targeted at indie/small teams.",
+    "revenue": "",
+    "source_link": "https://x.com/merlindru/status/2128841151432327515",
+    "source_platform": "x",
+    "engagement": "1 like, 31 views",
+    "score": 65
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "List of free open-source local alternatives to paid AI tools (AnythingLLM for docs/agents, Penpot for Figma, AppFlowy for Notion, etc.), gaining traction as users seek control without subscriptions.",
+    "why_us": "Rising interest in local/self-hosted AI wrappers reducing reliance on paid cloud AI; opportunity for better packaging or hybrid models.",
+    "revenue": "",
+    "source_link": "https://x.com/RealMarvelX/status/2128858647836885150",
+    "source_platform": "x",
+    "engagement": "3 likes, 17 views",
+    "score": 60
+  }
+]

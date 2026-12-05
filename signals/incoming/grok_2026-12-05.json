@@ -1,0 +1,62 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Навигационное приложение с опцией «более длинный маршрут, но менее стрессовый для нервной системы тревожного водителя». Люди хотят спокойные, менее агрессивные маршруты.",
+    "why_us": "Высокая вовлечённость (7364 лайка), конкретная боль, которую существующие карты (Google Maps, Waze) не решают. Потенциал для нишевого приложения или фичи в существующих.",
+    "revenue": "Нет данных",
+    "source_link": "https://x.com/amelia_tweetz/status/2119274812665401531",
+    "source_platform": "x",
+    "engagement": "7364 likes, 202 reposts",
+    "score": 92
+  },
+  {
+    "type": "demand_gap",
+    "what": "Единое музыкальное приложение, которое сочетает алгоритм YouTube, красивый UI Apple Music и фичи/UX Spotify.",
+    "why_us": "653 лайка на жалобу, ясная формулировка «I wish there was one app that did it all». Рынок музыки крупный, но фрагментирован.",
+    "revenue": "Нет данных",
+    "source_link": "https://x.com/pavansomwansi/status/2128567785756488172",
+    "source_platform": "x",
+    "engagement": "653 likes",
+    "score": 85
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "AI-стартап в развлекательной сфере (heyyyy — нарративная игра) вырос с $0 до $80M run rate за 7 месяцев с 3 человеками и флотом AI-агентов. Прибыльный.",
+    "why_us": "Реальные цифры выручки с минимальной командой благодаря агентам. Показывает потенциал AI-автоматизации для микро-команд.",
+    "revenue": "$80M run rate in 7 months",
+    "source_link": "https://x.com/arasakik/status/2128980687449702489",
+    "source_platform": "x",
+    "engagement": "3332 likes, 185 reposts",
+    "score": 95
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "GetEbook AI — AI-враппер, который генерирует полные ebooks за <10 минут (исследование → структура → текст → форматирование). $130K+ за 4 месяца, 1700+ платящих.",
+    "why_us": "Конкретные цифры дохода на узком AI-инструменте для создания контента. Показывает, что vibe-coding + Meta ads работают для нишевых продуктов.",
+    "revenue": "$130K+ in 4 months, ~$32.5k/mo avg",
+    "source_link": "https://x.com/starter_story/status/2128559511451644218",
+    "source_platform": "x",
+    "engagement": "94 likes, 112 bookmarks",
+    "score": 88
+  },
+  {
+    "type": "revenue_report",
+    "what": "Соло-фаундер из Бангалора запустил 30+ микро-приложений (в основном Chrome extensions и Google Workspace add-ons), 8 из них приносят деньги, $1M total revenue за 6 лет, ~1000 платящих/месяц, 0 сотрудников.",
+    "why_us": "Паттерн «одна вещь — одно приложение» + быстрая валидация через pre-order. Полезно для идей микро-SaaS.",
+    "revenue": "$1M total over 6 years, ~$1k+ MRR aggregate",
+    "source_link": "https://x.com/starter_story/status/2128915833133154738",
+    "source_platform": "x",
+    "engagement": "55 likes, 54 bookmarks",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "Люди жалуются на дорогие AI-видео и 3D-инструменты (Runway, Meshy): кредиты заканчиваются слишком быстро, результаты не соответствуют промпту, хочется бесплатные ретраи при плохом выводе.",
+    "why_us": "Многочисленные упоминания на G2 о дороговизне кредитов и плохом качестве. Возможность для более дешёвого/предсказуемого AI-видео или 3D-инструмента.",
+    "revenue": "Нет данных",
+    "source_link": "https://www.g2.com/products/runway-2022-01-04/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "Multiple 1-star and complaints about credits",
+    "score": 72
+  }
+]

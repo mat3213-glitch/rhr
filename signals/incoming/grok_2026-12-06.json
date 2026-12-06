@@ -1,0 +1,62 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Визуальный flight radar для интернет-трафика: отслеживать запросы от лэптопа через подводные кабели, exchange points и data centers.",
+    "why_us": "Высокая заинтересованность (110 лайков) в технической аудитории, нет готового решения, подходит для B2B/девопских инструментов.",
+    "revenue": "",
+    "source_link": "https://x.com/cneuralnetwork/status/2129541361690988886",
+    "source_platform": "x",
+    "engagement": "110 likes, 25 bookmarks",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "Обратный job board: сотрудники анонимно публикуют условия, при которых ушли бы с текущей работы, компании конкурируют за них.",
+    "why_us": "107 лайков, свежий пост, решает боль рынка труда/рекрутинга с стороны сотрудников.",
+    "revenue": "",
+    "source_link": "https://x.com/cneuralnetwork/status/2129478950418370827",
+    "source_platform": "x",
+    "engagement": "107 likes",
+    "score": 75
+  },
+  {
+    "type": "revenue_report",
+    "what": "Micro-SaaS Bazzly (автоматический поиск Reddit постов с проблемами и рекомендация SaaS) достиг $40K/month MRR после годов неудач.",
+    "why_us": "Конкретные цифры, путь от $0 до $40k, уроки по маркетингу и воронке.",
+    "revenue": "$40k/mo",
+    "source_link": "https://x.com/starter_story/status/2129293364772368632",
+    "source_platform": "x",
+    "engagement": "117 likes, 83 bookmarks",
+    "score": 85
+  },
+  {
+    "type": "revenue_report",
+    "what": "Kombat Evolve — SaaS для клубов единоборств: 1500€ MRR, +20 клубов в европейских странах, цель 6800€.",
+    "why_us": "Реальный рост niche SaaS, конкретные клиенты и цифры.",
+    "revenue": "1500€/mo",
+    "source_link": "https://x.com/sixringsbuild/status/2129307599527174266",
+    "source_platform": "x",
+    "engagement": "151 likes",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Один апп для музыки, который комбинирует алгоритм YouTube, UI Apple Music и фичи Spotify.",
+    "why_us": "658 лайков — сильный сигнал неудовлетворённости существующими стримингами.",
+    "revenue": "",
+    "source_link": "https://x.com/pavansomwansi/status/2128567785756488172",
+    "source_platform": "x",
+    "engagement": "658 likes",
+    "score": 82
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "План построения AI SaaS до $10k MRR за 4 часа в день, фокус на boring markets, продажа до создания.",
+    "why_us": "Детальный план с цифрами, высокая вовлечённость.",
+    "revenue": "target $10k MRR",
+    "source_link": "https://x.com/jonathaolimpio/status/2129314119845036446",
+    "source_platform": "x",
+    "engagement": "268 likes, 48 bookmarks",
+    "score": 70
+  }
+]

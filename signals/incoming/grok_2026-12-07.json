@@ -1,0 +1,72 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Massive price hikes on Harvest time-tracking tool after Bending Spoons acquisition (5x to 1000%+ increases, e.g. $69/mo to $821, $6k/yr to $30k). Users on Trustpilot leaving 1-star reviews and seeking affordable alternatives with stable pricing.",
+    "why_us": "Proven willingness to pay for time tracking + invoicing; acquisition-driven price shocks create immediate switching demand. High volume of complaints indicates repeatable pain.",
+    "revenue": "Existing alternatives like Toggl/Clockify charge $4-10/user; opportunity for stable flat-rate tool",
+    "source_link": "https://www.trustpilot.com/review/www.harvestapp.com",
+    "source_platform": "trustpilot",
+    "engagement": "31 reviews, multiple detailed 1-star complaints of extreme price increases",
+    "score": 88
+  },
+  {
+    "type": "demand_gap",
+    "what": "Users want a single music app combining YouTube's algorithm, Apple Music's UI, and Spotify's features/user-friendliness.",
+    "why_us": "High engagement (659 likes) on a clear feature gap in a massive market. Combines strengths of leaders.",
+    "revenue": "Music streaming is high-ARPU; even niche all-in-one could capture frustrated users",
+    "source_link": "https://x.com/pavansomwansi/status/2128567785756488172",
+    "source_platform": "x",
+    "engagement": "659 likes, 23 reposts, 22 replies, 24 bookmarks",
+    "score": 82
+  },
+  {
+    "type": "revenue_report",
+    "what": "Indie SaaS crossed $2,600 MRR. Founder notes SEO finally working again after previous slow month.",
+    "why_us": "Real, recent revenue milestone with public update; shows organic growth paths still viable for micro-SaaS.",
+    "revenue": "$2.6k MRR",
+    "source_link": "https://x.com/TusharKapil003/status/2129835643446665455",
+    "source_platform": "x",
+    "engagement": "66 likes, 5 reposts, 25 replies, 19 bookmarks",
+    "score": 75
+  },
+  {
+    "type": "revenue_report",
+    "what": "Facecam AI listed for sale: $4.3k MRR, $10k 30d revenue, 334 active subs, 83% profit margin, +212% growth, asking $150k (1.2x ARR).",
+    "why_us": "Verified revenue numbers on TrustMRR; demonstrates viable AI/video micro-SaaS with strong margins and growth.",
+    "revenue": "$4.3k MRR",
+    "source_link": "https://x.com/trust_mrr/status/2129791901692055834",
+    "source_platform": "x",
+    "engagement": "11 likes, 5 bookmarks",
+    "score": 70
+  },
+  {
+    "type": "defi_yield",
+    "what": "Stablecoin yield tier list post-crash: top options like Curve scrvUSD ~6.4%, Fluid USDC 4.5%, Gauntlet Prime USDC on Base 4.1%, Maple syrupUSDC ~5.2%. Emphasis on withdrawability and who pays the yield.",
+    "why_us": "Current, specific APYs with risk analysis after market stress; useful for yield strategies on Base/Ethereum.",
+    "revenue": "4-6.4% APY on stablecoins",
+    "source_link": "https://x.com/punkquidity/status/2129929387877310695",
+    "source_platform": "x",
+    "engagement": "14 likes, 3 bookmarks, 4 replies",
+    "score": 65
+  },
+  {
+    "type": "automation",
+    "what": "List of 31 small Telegram bot ideas that can become cash-flowing micro-businesses (e.g. reply guy tracker, group paywall bot, subscription reminder). Monetization via SaaS fees or % of payments.",
+    "why_us": "Concrete, low-barrier automation products with clear payer personas and pricing examples ($19-99/mo, 5-10% fees).",
+    "revenue": "$19-99/mo SaaS or transaction fees",
+    "source_link": "https://x.com/AdiFlips/status/1993297419354923122",
+    "source_platform": "x",
+    "engagement": "High (thread with ideas for profitable bots)",
+    "score": 68
+  },
+  {
+    "type": "demand_gap",
+    "what": "Wish for an iOS app for Google Antigravity (agentic development platform).",
+    "why_us": "Specific missing mobile client for a rising AI coding/agent tool; early signal for companion apps.",
+    "revenue": "Potential paid companion or mobile agent runner",
+    "source_link": "https://x.com/rudrank/status/2129842814775369881",
+    "source_platform": "x",
+    "engagement": "41 likes, 8 replies, 2 bookmarks",
+    "score": 62
+  }
+]

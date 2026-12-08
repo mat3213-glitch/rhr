@@ -1,0 +1,82 @@
+[
+  {
+    "type": "revenue_report",
+    "what": "Marc Lou's DataFast SaaS reached $30K MRR after 2 years with no traditional marketing (no SEO, ads, or sponsorships). Growth from audience and word-of-mouth, thanking 1,387 paying customers.",
+    "why_us": "High-engagement public revenue milestone showing audience-driven growth model for indie SaaS. Concrete numbers and timeline.",
+    "revenue": "$30K/mo",
+    "source_link": "https://x.com/marclou/status/2095848353989058621",
+    "source_platform": "x",
+    "engagement": "1088 likes, 245 replies, 263k views",
+    "score": 88
+  },
+  {
+    "type": "demand_gap",
+    "what": "App that lets startup employees spend locked equity instantly (rent, flights, groceries) straight from their cap table instead of waiting a decade.",
+    "why_us": "Explicit request to build ('someone should build'), addresses major liquidity pain for equity holders with real financial stakes.",
+    "revenue": "Potential high-ticket fintech",
+    "source_link": "https://x.com/iamnotstatic/status/2081017285829861502",
+    "source_platform": "x",
+    "engagement": "85 likes, 23 replies",
+    "score": 72
+  },
+  {
+    "type": "automation",
+    "what": "Altcoinist Telegram bot + app generated $684,830 revenue on $67.8M trading volume with 24,451 users since Feb 2025. Biggest month $133k revenue. Buybacks and rewards.",
+    "why_us": "Proven monetization of Telegram bot in crypto/trading niche with full public numbers and growth (5.7x YoY).",
+    "revenue": "~$57K/mo average recently",
+    "source_link": "https://x.com/Altcoinist/status/2130019050713678153",
+    "source_platform": "x",
+    "engagement": "87 likes, 22 replies",
+    "score": 82
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "SoundBoost AI music post-production tool hit $37.1K MRR (3,078 subs), grew from $9.4K Jan to $60.5K Nov verified on TrustMRR.",
+    "why_us": "Concrete AI wrapper success in music with verified revenue growth and specific features (prompt mastering, free stems).",
+    "revenue": "$37.1K/mo",
+    "source_link": "https://x.com/alphaw0ng/status/2129795345576333737",
+    "source_platform": "x",
+    "engagement": "12 likes",
+    "score": 68
+  },
+  {
+    "type": "revenue_report",
+    "what": "MagicPath (ex-Anthropic founder) added $500K ARR in first week after landing in top of ChatGPT plugin store. Two weeks of featured placement estimated worth $3.5M in ads.",
+    "why_us": "Shows extreme distribution leverage via ChatGPT plugins for AI tools with rapid revenue ramp.",
+    "revenue": "$500K ARR added in week 1",
+    "source_link": "https://x.com/aakashgupta/status/2128570716710932595",
+    "source_platform": "x",
+    "engagement": "High (podcast/thread context)",
+    "score": 85
+  },
+  {
+    "type": "demand_gap",
+    "what": "Small teams are building virtually every internal tool (feedback, analytics) and cancelling most SaaS subscriptions because custom-built ones are better and per-seat pricing is laughable in 2026.",
+    "why_us": "121 likes, signals strong shift away from traditional SaaS towards custom/internal or AI-built alternatives. Recurring pain of tool fatigue and cost.",
+    "revenue": "N/A (cost savings + opportunity)",
+    "source_link": "https://x.com/signulll/status/2129977394752614861",
+    "source_platform": "x",
+    "engagement": "121 likes, 26 replies",
+    "score": 76
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Prompt Generator soft-launched: 76 sign-ups, 8 lifetime sales at $149 ($1,118 net), 324 prompts generated. Soft launch via existing audience, directories, small ad test (ads failed).",
+    "why_us": "Transparent early numbers on AI prompt tool with multi-model support. Shows soft-launch tactics.",
+    "revenue": "$1.1K total so far",
+    "source_link": "https://x.com/nicklaunches/status/2125983185565880443",
+    "source_platform": "x",
+    "engagement": "Low-moderate",
+    "score": 62
+  },
+  {
+    "type": "demand_gap",
+    "what": "G2 reviews highlight recurring complaints: Missive too expensive for small teams with AI-like generic support and duplicate emails; general SaaS purchase regret from unexpected total cost of ownership (35% cite more expensive than expected).",
+    "why_us": "Aggregated review pain on pricing, support quality, and hidden costs across review platforms. High volume of similar feedback.",
+    "revenue": "N/A",
+    "source_link": "https://www.g2.com/products/missive/reviews and Capterra tech trends reports",
+    "source_platform": "g2",
+    "engagement": "Multiple detailed reviews",
+    "score": 65
+  }
+]

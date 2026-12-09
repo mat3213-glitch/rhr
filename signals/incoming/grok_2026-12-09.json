@@ -1,0 +1,82 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Нет хорошего потребительского устройства/приложения для трекинга ночных эрекций/клиторальных изменений у женщин (в отличие от мужских устройств за $275). Текущее решение — лабораторный проб за $15k+.",
+    "why_us": "Ясный гендерный разрыв в хелс-техе, высокая вовлечённость (274 лайка), потенциал для wearable + app в health tracking.",
+    "revenue": "Потенциал $20-50/mo подписка или одноразовая покупка устройства",
+    "source_link": "https://x.com/_katetolo/status/2130416378368651491",
+    "source_platform": "x",
+    "engagement": "274 likes, 6 reposts, 13 replies, 45 bookmarks",
+    "score": 85
+  },
+  {
+    "type": "demand_gap",
+    "what": "Приложение для навигации по Accra на trotro (маршрутки общественного транспорта): ввод точки A и B → какой trotro брать и где выходить. Такси банкротят.",
+    "why_us": "Локальная боль в Африке, экономия денег, 67 лайков, высокий потенциал для городского приложения.",
+    "revenue": "Freemium / ads / local partnerships, потенциал тысячи пользователей",
+    "source_link": "https://x.com/JoyBarson/status/2130640127537877045",
+    "source_platform": "x",
+    "engagement": "67 likes, 13 reposts, 11 replies, 7 bookmarks, 3k views",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Единое музыкальное приложение, которое совмещает алгоритм YouTube, красивый UI Apple Music и фичи Spotify.",
+    "why_us": "Высокая вовлечённость (659 лайков), классическая боль фрагментации стриминга.",
+    "revenue": "Subscription $10-15/mo, потенциал миллионы пользователей",
+    "source_link": "https://x.com/pavansomwansi/status/2128567785756488172",
+    "source_platform": "x",
+    "engagement": "659 likes, 23 reposts, 22 replies, 23 bookmarks, 40k views",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "Инструмент, который извлекает основной тезис, ключевые цифры и ограничения из научных статей/книг (первый проход для подкастера). Автор готов платить $49/мес.",
+    "why_us": "Явная готовность платить, конкретная боль исследователей/подкастеров, AI-wrapper потенциал.",
+    "revenue": "$49/mo заявленная цена, B2B/prosumer",
+    "source_link": "https://x.com/Briankeating/status/2127462158976086019",
+    "source_platform": "x",
+    "engagement": "36 likes, 1 repost, 12 replies, 10 bookmarks",
+    "score": 75
+  },
+  {
+    "type": "revenue_report",
+    "what": "TrustMRR (Marc Lou) генерирует MRR исключительно из рекламы, коррелирует с 250k месячным трафиком. Год спустя MRR держится, низкий churn у рекламодателей.",
+    "why_us": "Реальный пример устойчивого ad-based MRR на трафике, идеи для директорий/лидербордов.",
+    "revenue": "Стабильный MRR от ads, спонсоры тратят $20k+",
+    "source_link": "https://x.com/marclou/status/2130651433628524742",
+    "source_platform": "x",
+    "engagement": "59 likes, 2 reposts, 29 replies, 7 bookmarks, 6.5k views",
+    "score": 70
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "SoundBoost (музыкальный AI-инструмент для мастеринга и др.): вырос до ~$37k MRR, ~3100 подписк, word-of-mouth, добавляет фичи (stem splitter и т.д.).",
+    "why_us": "Пример успешного нишевого AI-wrapper с ростом, в отличие от single-feature которые падают.",
+    "revenue": "$37.1k MRR, ~3100 subs",
+    "source_link": "https://x.com/elvismei627/status/2130397258046669144",
+    "source_platform": "x",
+    "engagement": "0 likes на посте, но данные верифицированы TrustMRR",
+    "score": 68
+  },
+  {
+    "type": "demand_gap",
+    "what": "Отсутствие OS-настройки для полного отключения hover-эффектов. Много софта абьюзирует hover.",
+    "why_us": "Конкретная UX-боль, 126 лайков, от дизайнера Inter/Figma.",
+    "revenue": "Может быть частью OS или utility app",
+    "source_link": "https://x.com/rsms/status/2128927600655708517",
+    "source_platform": "x",
+    "engagement": "126 likes, 1 repost, 20 replies, 32 bookmarks, 15k views",
+    "score": 65
+  },
+  {
+    "type": "automation",
+    "what": "Telegram-бот NO WICK для Solana/Jupiter Perps: алерты до ликвидации, кнопка добавить collateral. Ранняя стадия, 0 платящих пока.",
+    "why_us": "Конкретная боль ликвидаций на перпах (57% в пределах 2% от entry), бот с монетизационным потенциалом.",
+    "revenue": "0 пока, потенциал subscription или fee от трейдеров",
+    "source_link": "https://x.com/marrnueldev/status/2130619898577514978",
+    "source_platform": "x",
+    "engagement": "4 likes, demo + code публичные",
+    "score": 62
+  }
+]

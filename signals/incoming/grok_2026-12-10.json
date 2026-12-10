@@ -1,0 +1,52 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "App for navigating Accra (Ghana) with trotro (shared minibuses): input destination, get which trotro to take, where to board/alight. Users complain expensive rides (Uber/etc.) and lack of reliable public transit routing.",
+    "why_us": "High engagement (950+ likes, 200+ bookmarks) on specific local pain. Emerging market, recurring daily need, potential for freemium or ads/local partnerships. Existing partial solutions like sailrides.co mentioned but not fully solving.",
+    "revenue": "Potential $5-15/mo or transaction fees; similar transit apps in other markets scale to $10k+ MRR",
+    "source_link": "https://x.com/JoyBarson/status/2130640127537877045",
+    "source_platform": "x",
+    "engagement": "951 likes, 137 reposts, 217 bookmarks, 37 replies",
+    "score": 88
+  },
+  {
+    "type": "demand_gap",
+    "what": "Consumer-friendly wearable/sensor + app for women to measure nighttime clitoral erections (similar to male nocturnal penile tumescence devices). Current options are expensive lab equipment ($15k+ probe). Uses cheap light sensors like smartwatches.",
+    "why_us": "Gender gap in health tech. High engagement (300+ likes). Specific, measurable pain with medical relevance (vascular health marker). Clear tech path from existing sensors. Willingness to pay for personal health tracking.",
+    "revenue": "Device $200-400 + app subscription $10-20/mo; analogous male devices exist and sell",
+    "source_link": "https://x.com/_katetolo/status/2130416378368651491",
+    "source_platform": "x",
+    "engagement": "312 likes, 46 bookmarks, 13 replies",
+    "score": 75
+  },
+  {
+    "type": "revenue_report",
+    "what": "Postiz: open-source social media scheduler with AI agents. Solo founder Nevo David. Verified $530k+ MRR (Dec 10 2026), ~$6M ARR, 15k+ subs, bootstrapped. Grew from ~$17k MRR start of 2026 via AI agent distribution and open-source.",
+    "why_us": "Concrete verified revenue numbers from TrustMRR/Stripe. Example of AI wrapper + open-source + agent distribution model working at scale. Relevant for micro-SaaS and AI product ideas.",
+    "revenue": "$530,000/mo MRR (verified)",
+    "source_link": "https://theaireceipts.com/case-studies/postiz/",
+    "source_platform": "other",
+    "engagement": "Leaderboard #1 of 77 AI businesses, multiple third-party verifications",
+    "score": 92
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Lovable.dev (AI app builder): multiple 1-star Trustpilot reviews citing rapid credit burn, price increases (from ~£30/day to £200+), bugs (black screens, freezes), poor support, and 'scam-like' behavior. Users invested heavily then hit walls.",
+    "why_us": "Clear pain with existing popular AI coding/no-code tool. Opportunity for more transparent pricing, better credit models, or specialized alternatives. Recurring complaints about cost predictability.",
+    "revenue": "Users reporting high spend ($100-200+/day); market for cheaper/more reliable AI builders",
+    "source_link": "https://www.trustpilot.com/review/lovable.dev?stars=1",
+    "source_platform": "trustpilot",
+    "engagement": "Multiple detailed 1-star reviews (company overall 'Great' but strong negative cluster on pricing/support)",
+    "score": 70
+  },
+  {
+    "type": "demand_gap",
+    "what": "Better handling of SaaS price hikes post-acquisition (e.g. Loom after Atlassian). Users report sudden jumps (11 to 18/mo or 20x for teams), forced seat upgrades without consent, hard cancellation, lost features.",
+    "why_us": "Recurring SaaS complaint pattern. Opportunity for tools that monitor pricing, auto-negotiate, or alternative video messaging with stable pricing/simple cancellation.",
+    "revenue": "N/A (pain signal); affected users are paying customers switching or churning",
+    "source_link": "https://www.trustpilot.com/review/atlassian.com",
+    "source_platform": "trustpilot",
+    "engagement": "Multiple 1-star reviews on Loom/Atlassian pricing after acquisition",
+    "score": 65
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "AI agent that automatically explores a deployed app like a first-time user: clicks every button/form, detects broken flows/UI issues, and reports a list of failures. Users explicitly say they would pay on day one.",
+    "why_us": "High engagement (552 likes, 462 bookmarks, 493 replies) shows strong validated demand from developers/founders tired of manual QA. Partial solutions exist (Playwright agents, QA.tech) but pure 'idiot-user simulation' with zero-setup reporting is still gap.",
+    "revenue": "Potential $20-50/mo per user or usage-based; similar QA tools monetize well",
+    "source_link": "https://x.com/weswinder/status/2131161841472815605",
+    "source_platform": "x",
+    "engagement": "552 likes, 462 bookmarks, 493 replies, 118k views",
+    "score": 92
+  },
+  {
+    "type": "revenue_report",
+    "what": "Indie SaaS Reachlee crossed $2,700 MRR (from $2,600), with UI revamp and WhatsApp/TikTok integrations planned. SEO working.",
+    "why_us": "Concrete recent MRR number from solo founder; shows viable micro-SaaS path in growth tools.",
+    "revenue": "$2,700/mo MRR",
+    "source_link": "https://x.com/TusharKapil003/status/2131323995593261451",
+    "source_platform": "x",
+    "engagement": "35 likes, 13 bookmarks",
+    "score": 68
+  },
+  {
+    "type": "revenue_report",
+    "what": "reeldrop crossed $860 MRR (verified on TrustMRR), growing with 1-2 new paying customers/day via SEO, AIO, and ChatGPT/Claude plugins.",
+    "why_us": "Transparent growth + channels that work for AI-related SaaS; verified revenue.",
+    "revenue": "$860/mo MRR",
+    "source_link": "https://x.com/Souradip3000/status/2131041475811070188",
+    "source_platform": "x",
+    "engagement": "41 likes, 13 bookmarks",
+    "score": 70
+  },
+  {
+    "type": "demand_gap",
+    "what": "Private/zero-data-retention frontier AI (people willing to pay 2-3x enterprise or +$20/mo extra). Repeated asks on HN for AI that doesn't train on or store prompts.",
+    "why_us": "Recurring demand gap from analysis of 4,400 HN posts; 7 asks including 4 'I'd pay'. Privacy/compliance is rising pain for companies.",
+    "revenue": "Premium pricing $50-200/mo or enterprise",
+    "source_link": "https://dev.to/hnidearadar/i-had-ai-read-4400-hacker-news-posts-these-are-the-10-tools-people-most-want-built-15h4",
+    "source_platform": "other",
+    "engagement": "Analysis of thousands of HN comments; top requested tools",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "CRM/PM tools switching driven by poor capability fit (31%), ease of use (27%), and price/value (15%). Trustpilot shows heavy complaints on Asana, HubSpot, monday.com about pricing traps, poor support, data issues, and forced upgrades.",
+    "why_us": "Massive volume of reviews (thousands) confirm ongoing pain with incumbents. Opportunity for simpler, fair-priced, better-supported alternatives for SMBs.",
+    "revenue": "SMB SaaS $10-30/user/mo typical; migration market large",
+    "source_link": "https://learn.g2.com/crm-migration",
+    "source_platform": "g2",
+    "engagement": "Based on 12K+ G2 reviews + Trustpilot 1-star clusters",
+    "score": 75
+  },
+  {
+    "type": "defi_yield",
+    "what": "High-yield stable/volatile pools tracked Dec 2026: Uniswap V3 WETH-USDC on Base ~72.9% APR ($134M TVL); Sky STUSDS ~23.8% APY; various Morpho/Euler USDC 7-11% on Base/Ethereum.",
+    "why_us": "Concrete current yields with TVL for risk assessment; Base and Ethereum opportunities for yield strategies or tools.",
+    "revenue": "72.9% APR / 23.8% APY (fees/rewards)",
+    "source_link": "https://yieldscope.io/en/defi/",
+    "source_platform": "other",
+    "engagement": "Live data aggregator, high TVL pools",
+    "score": 65
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Multiple indie reports of AI-powered micro-SaaS hitting low-to-mid thousands MRR quickly (e.g. via SEO + AI distribution). Median indie MRR posters around $2k; top quartile higher.",
+    "why_us": "Confirms AI wrappers and vertical AI tools still generate real (if modest) revenue when distribution works; median data tempers hype.",
+    "revenue": "$2k median MRR among posters; examples $860-$2.7k recent",
+    "source_link": "https://x.com/elvismei627/status/2130799123469390141",
+    "source_platform": "x",
+    "engagement": "Analysis of 343 founders; individual posts 20-40 likes",
+    "score": 62
+  }
+]

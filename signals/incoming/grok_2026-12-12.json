@@ -1,0 +1,72 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Приложение, которое позволяет удалить себя из телефонов других людей (контроль над персональными данными и фото в чужих устройствах)",
+    "why_us": "Сильная боль в приватности: люди хотят управлять своими данными в чужих телефонах. 100 лайков за день, свежий сигнал о спросе на инструмент для data deletion / remote wipe личного контента.",
+    "revenue": "Потенциал подписки $5-15/mo за privacy tools",
+    "source_link": "https://x.com/Dave37530840210/status/2131571407922573380",
+    "source_platform": "x",
+    "engagement": "100 likes, 10 replies, 2357 views",
+    "score": 72
+  },
+  {
+    "type": "revenue_report",
+    "what": "Solo founder Youcef Hanaia перешёл с $9k до $13k MRR за 9 дней с iOS apps + SaaS",
+    "why_us": "Конкретные цифры роста micro-SaaS/iOS продуктов. Показывает, что быстрый рост возможен даже у молодых фаундеров.",
+    "revenue": "$13k MRR",
+    "source_link": "https://x.com/poysa213/status/2131720526896730285",
+    "source_platform": "x",
+    "engagement": "8 likes на обновлении, предыдущий пост ~78 likes",
+    "score": 78
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "WalletFeed — первое vibe-coded приложение Phil Harrison, экспортирует транзакции Apple Card в CSV и YNAB, построено с Grok Bot, $500 MRR",
+    "why_us": "Классический AI wrapper / micro-SaaS на узкую боль (экспорт данных из закрытой экосистемы Apple). Быстрый запуск и монетизация.",
+    "revenue": "$500 MRR",
+    "source_link": "https://x.com/makefunai/status/2131489503575740727",
+    "source_platform": "x",
+    "engagement": "267 likes, 26 reposts, 249 quotes, 10k+ views",
+    "score": 85
+  },
+  {
+    "type": "revenue_report",
+    "what": "Социальное gratitude приложение Eric: $150 MRR и $1000 общего revenue после виральности в Румынии, снижения цен, проблем с ads и retention",
+    "why_us": "Детальный разбор маркетинга B2C app: ценовая чувствительность по странам, ads не работают на cheap installs, organic + UGC.",
+    "revenue": "$150 MRR / $1k total",
+    "source_link": "https://x.com/ericcosulea/status/2131720129272754347",
+    "source_platform": "x",
+    "engagement": "16 likes, 9 replies",
+    "score": 68
+  },
+  {
+    "type": "demand_gap",
+    "what": "AI-агенты заменяют дорогие SaaS (Версел, Sentry, Mixpanel, PostHog), потому что нужные фичи закрыты за Enterprise-планами или их дешевле построить самим",
+    "why_us": "Массовый тренд: команды отказываются от SaaS из-за цены и отсутствия гибких фич. 266 лайков. Возможность для дешёвых/открытых альтернатив или AI-генерируемых инструментов.",
+    "revenue": "Экономия на сабскрипшнах высокая у команд",
+    "source_link": "https://x.com/phuctm97/status/2127730410960658743",
+    "source_platform": "x",
+    "engagement": "266 likes, 9 reposts, 73 replies, 96k views",
+    "score": 88
+  },
+  {
+    "type": "demand_gap",
+    "what": "Algolia слишком дорогая при масштабировании: цена растёт быстро от search volume, records, keystrokes. Пользователи просят гибкие/предсказуемые цены.",
+    "why_us": "Повторяющаяся жалоба на G2 на pricing search-as-a-service. Возможность для более дешёвых альтернатив (Meilisearch, Typesense или self-hosted AI search).",
+    "revenue": "Algolia берёт высокие чеки с растущих компаний",
+    "source_link": "https://www.g2.com/products/algolia/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "Множественные отзывы с жалобами на pricing",
+    "score": 70
+  },
+  {
+    "type": "revenue_report",
+    "what": "PostFast (social media scheduler) достиг $10.8k MRR, рост +30% за месяц",
+    "why_us": "Ещё один пример успешного micro-SaaS в категории social scheduling с реальными цифрами с Indie Hackers/X.",
+    "revenue": "$10.8k MRR",
+    "source_link": "https://www.indiehackers.com/post/numbers/his-side-projects-lost-money-for-years-now-his-scheduler-is-at-10-8k-mrr-qBXUNQoc7ttmLi95LUUM",
+    "source_platform": "other",
+    "engagement": "Обсуждение на IH",
+    "score": 65
+  }
+]

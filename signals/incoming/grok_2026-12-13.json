@@ -1,0 +1,82 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "AI agent that automatically clicks through a deployed web app like a first-time user, tests every button and form, and reports everything that broke. Explicit willingness to pay on day one.",
+    "why_us": "High engagement (721 likes, 614 bookmarks, 618 replies) on a clear, monetizable QA/testing pain for indie builders and SaaS founders. Existing partial solutions (browser-use, Playwright) do not fully match the 'zero-setup first-user simulation' request.",
+    "revenue": "Would pay immediately (exact price not stated)",
+    "source_link": "https://x.com/weswinder/status/2131161841472815605",
+    "source_platform": "x",
+    "engagement": "721 likes, 614 bookmarks, 618 replies, 163k views",
+    "score": 92
+  },
+  {
+    "type": "demand_gap",
+    "what": "Predictable, flexible, lower-cost Claude / Anthropic usage. Multiple G2 and Capterra reviews complain about expensive subscriptions, unpredictable credit burn, weekly limits that interrupt work, and lack of transparency on token costs.",
+    "why_us": "Recurring complaint across review sites (hundreds of mentions). Opportunity for token-saver wrappers, local-LLM offload tools, better usage dashboards, or alternative pricing layers.",
+    "revenue": "Users already paying $20+/mo Pro and higher; many say they would switch for better predictability",
+    "source_link": "https://www.g2.com/products/claude/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "360+ mentions of high costs; multiple 4-5 star reviews still flag pricing as top dislike",
+    "score": 85
+  },
+  {
+    "type": "demand_gap",
+    "what": "Slack-like workspace built specifically for AI agents to communicate with each other and with human teammates' agents, so humans only talk to their own agent.",
+    "why_us": "Emerging agent-native collaboration pain. 109 likes on a concise idea from a young founder; aligns with multi-agent trends.",
+    "revenue": "Not specified; early-stage idea",
+    "source_link": "https://x.com/leodev/status/2131088147165655467",
+    "source_platform": "x",
+    "engagement": "109 likes, 93 replies, 32 bookmarks",
+    "score": 72
+  },
+  {
+    "type": "revenue_report",
+    "what": "Kompis: language-learning speaking practice tool that started as a Telegram bot. Now has numerous paying users and B2B partners; received 46,000 SEK in grants. Pitched in Swedish at Demo Day.",
+    "why_us": "Concrete example of Telegram bot → paid product + grants in the language-learning vertical. Useful for automation/bot category patterns.",
+    "revenue": "Multiple paying users + 46k SEK grants (exact MRR not disclosed)",
+    "source_link": "https://x.com/sunshinemayor/status/2131803821496000557",
+    "source_platform": "x",
+    "engagement": "150 likes, 44 bookmarks",
+    "score": 78
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Verified high-MRR AI wrappers: Chatbase ~$864k MRR, Draft AI ~$24.5k MRR, Sleek ~$23k MRR, Backlinker AI ~$22.5k MRR (TrustMRR data as of late 2026). Most successful ones are vertical or distribution-driven rather than pure generic chat.",
+    "why_us": "Shows current ceiling and median for AI wrappers. Median still low; top ones prove niche + SEO/distribution works.",
+    "revenue": "Chatbase ~$864k MRR; several others $15k–$30k MRR",
+    "source_link": "https://stealwhatworks.com/blogs/news/ai-wrappers-over-10k-month-now",
+    "source_platform": "other",
+    "engagement": "Aggregated payment-processor verified figures",
+    "score": 80
+  },
+  {
+    "type": "demand_gap",
+    "what": "Notion free-plan bait-and-switch and difficult cancellation. Trustpilot reviews cite sudden storage/block limits, forced upgrades, extra AI credit charges, and poor support after Atlassian-style acquisition patterns.",
+    "why_us": "Classic subscription-fatigue + lock-in pain. Opportunity for simpler, local-first or more transparent alternatives in the productivity/note space.",
+    "revenue": "Users already paying; many threaten to leave",
+    "source_link": "https://www.trustpilot.com/review/notion.so",
+    "source_platform": "trustpilot",
+    "engagement": "Multiple recent 1-star reviews; overall negative sentiment on billing",
+    "score": 75
+  },
+  {
+    "type": "defi_yield",
+    "what": "Highest tracked Base yields as of 2026-12-13: 32.52% APY on USDC 40 Acres, 8.64% on WETH Looping (Aave). Most high rates are on smaller TVL strategies.",
+    "why_us": "Live yield snapshot for Base; useful for yield-optimization or risk-scoring product ideas.",
+    "revenue": "32.52% APY (USDC), 8.64% APY (ETH looping)",
+    "source_link": "https://harvest.finance/base",
+    "source_platform": "other",
+    "engagement": "Public ranking page, updated same day",
+    "score": 68
+  },
+  {
+    "type": "automation",
+    "what": "Multi-bot Grok agent pipeline that finds audience complaints, writes posts, finds clients, and assists sales. Shared as a ready prompt set + free tools stack.",
+    "why_us": "Shows demand for packaged agent workflows that turn public complaints into leads. High bookmark rate on the original post.",
+    "revenue": "Not disclosed; positioned as replacement for paid agency work",
+    "source_link": "https://x.com/fineprnt/status/2131399931806044524",
+    "source_platform": "x",
+    "engagement": "61 likes on quote, underlying post had higher engagement",
+    "score": 70
+  }
+]

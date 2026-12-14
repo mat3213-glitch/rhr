@@ -1,0 +1,82 @@
+[
+  {
+    "type": "revenue_report",
+    "what": "PlugKit (AI social media agent layer for Claude/ChatGPT/MCP): $18,505 MRR after 99 days, 351 active subscriptions, zero funding, already profitable. Grew from $10k (Day 75) to $17k+ recently; targeting $100k MRR by end of January. Founder non-technical, uses Claude Code + small team.",
+    "why_us": "Proven high-velocity growth of AI agent wrapper for social ops; shows MCP/AI-native tools can hit strong MRR quickly with distribution focus.",
+    "revenue": "$18,505 MRR, 351 subs",
+    "source_link": "https://x.com/AntoineBlanco99/status/2132448024894873817",
+    "source_platform": "x",
+    "engagement": "10 likes, 2.5k views, detailed public updates",
+    "score": 88
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Shipped & Paid tracks 100+ AI-built apps with real revenue. Verified top: Kolbo.AI ~$79k last 30d, Brawler $55k, Post Bridge $48k MRR, Laper $46k. Median verified ~$2.3k/mo. Many solo/Claude Code/Cursor builds.",
+    "why_us": "Concrete proof that AI coding tools enable micro-SaaS with verified payments; niches in health, social, design still open.",
+    "revenue": "$2k-$79k/mo verified range",
+    "source_link": "https://shippedandpaid.com/top-verified-revenue/",
+    "source_platform": "other",
+    "engagement": "Public verified database, updated Dec 2026",
+    "score": 82
+  },
+  {
+    "type": "revenue_report",
+    "what": "Eric Djavid: 2 apps launched in 2026 crossed $1,700 MRR (Lewis English learning ~$1.2k, BlablaFrench ~$0.4k). Low costs (~$30/mo stack with Claude, Supabase, etc.).",
+    "why_us": "Indie mobile AI apps viable with minimal infra; public progress updates show path for language/education niches.",
+    "revenue": "$1,700 MRR",
+    "source_link": "https://x.com/ericdjav/status/2130638193686970871",
+    "source_platform": "x",
+    "engagement": "54 likes, 53 replies",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Humanities researchers wish for integrated tool: Zotero + Gemini/AI + Google Scholar + MS Word equivalent of Claude. No good Claude-like for academic writing/citations in one place.",
+    "why_us": "Specific vertical gap in AI research tools; academics willing to pay for workflow integration over generic chat.",
+    "revenue": "N/A (explicit wish)",
+    "source_link": "https://x.com/lunam0ss/status/2132347798859161669",
+    "source_platform": "x",
+    "engagement": "Low likes but precise pain statement",
+    "score": 65
+  },
+  {
+    "type": "demand_gap",
+    "what": "Recurring complaints: Claude, OpenAI, Grammarly too expensive / unpredictable usage costs / hallucinations / features behind paywalls. Users switch to free AI (Apple Intelligence etc.) then return for quality; subscription fatigue high. G2/Capterra/Trustpilot show pricing as top dislike.",
+    "why_us": "Opportunity for transparent, predictable, niche AI tools or cheaper alternatives with clear limits and better value.",
+    "revenue": "N/A",
+    "source_link": "https://www.g2.com/products/claude/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "Hundreds of mentions of cost/limits on G2; similar on Capterra Trustpilot",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "Atlassian/Loom: post-acquisition price hikes, unexpected subscription charges, forced upgrades, poor cancel flows. Multiple 1-star Trustpilot reviews on greedy pricing after takeover.",
+    "why_us": "Classic post-acquisition monetization backlash; market for simpler, fair-priced video messaging or alternatives.",
+    "revenue": "N/A",
+    "source_link": "https://www.trustpilot.com/review/atlassian.com",
+    "source_platform": "trustpilot",
+    "engagement": "194 reviews, many recent on Loom pricing",
+    "score": 70
+  },
+  {
+    "type": "demand_gap",
+    "what": "Capterra data: 76% customers feel subscription fatigue/financial strain; 42% canceled in last 90 days mainly due to cost vs value. Preference for tiered/flexible pricing over flat fees.",
+    "why_us": "Broad signal of SaaS pricing resistance; favor usage-based, lower-entry, or one-time tools.",
+    "revenue": "N/A",
+    "source_link": "https://www.capterra.com/resources/subscription-fatigue/",
+    "source_platform": "capterra",
+    "engagement": "Survey-based insights",
+    "score": 68
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "SuperX (X growth tool): $22k MRR verified (TrustMRR/Stripe), built with Claude Code by solo dev. Helps find viral posts, write, schedule, engage.",
+    "why_us": "Example of AI-assisted growth tool for X itself hitting solid MRR.",
+    "revenue": "$22,281 MRR",
+    "source_link": "https://shippedandpaid.com/cases/superx-x-growth-tool-22k-mrr-claude-code/",
+    "source_platform": "other",
+    "engagement": "Verified public case",
+    "score": 78
+  }
+]

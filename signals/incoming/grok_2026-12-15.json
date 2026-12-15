@@ -1,0 +1,72 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Агент, который кликает по всем кнопкам и формам задеплоенного приложения как первый пользователь и присылает список сломанного. Явная готовность платить с первого дня.",
+    "why_us": "Высокая вовлечённость (722 лайка, 619 реплаев), свежий сигнал (10 декабря), конкретная боль QA для indie-разработчиков и стартапов. Легко автоматизировать с помощью AI-агентов.",
+    "revenue": "N/A (demand gap)",
+    "source_link": "https://x.com/weswinder/status/2131161841472815605",
+    "source_platform": "x",
+    "engagement": "722 likes, 619 replies, 610 bookmarks",
+    "score": 95
+  },
+  {
+    "type": "demand_gap",
+    "what": "Инструмент для быстрого создания внутренних инструментов команды: фронтенд/бэкенд, супер-быстрый деплой, доступ только тиммейтам. Сейчас используют Vercel + Neon, но хочется лучше.",
+    "why_us": "Конкретная боль от основателя, 83 лайка, рынок internal tools растёт с падением стоимости разработки.",
+    "revenue": "N/A",
+    "source_link": "https://x.com/leodev/status/2132520746098524177",
+    "source_platform": "x",
+    "engagement": "83 likes, 57 replies",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "AI-агенты строят кастомные замены для SaaS (Верцел, Sentry, Mixpanel, PostHog), потому что нужные фичи отсутствуют или заперты за Enterprise-планом. 95% SaaS может исчезнуть по этой причине.",
+    "why_us": "268 лайков, тренд замены дорогого SaaS кастомными AI-решениями, высокая платёжеспособность девов.",
+    "revenue": "N/A",
+    "source_link": "https://x.com/phuctm97/status/2127730410960658743",
+    "source_platform": "x",
+    "engagement": "268 likes, 72 replies",
+    "score": 88
+  },
+  {
+    "type": "revenue_report",
+    "what": "Приложение достигло $10k MRR, при этом AI-агенты полностью ведут маркетинг (постинг через Postiz и т.д.).",
+    "why_us": "Конкретные цифры дохода + автоматизация с AI, свежий пост (сегодня).",
+    "revenue": "$10k MRR",
+    "source_link": "https://x.com/nestymee/status/2132822999074271277",
+    "source_platform": "x",
+    "engagement": "71 likes, 119 bookmarks",
+    "score": 82
+  },
+  {
+    "type": "revenue_report",
+    "what": "SaaS для залов единоборств (БЖЖ) достиг +1500€ MRR после увольнения с работы девопса. Параллельно запускает свой клуб.",
+    "why_us": "Нишевый vertical SaaS с реальным доходом, indie-hacker история, 96 лайков.",
+    "revenue": "+1500€ MRR",
+    "source_link": "https://x.com/sixringsbuild/status/2132783709484892244",
+    "source_platform": "x",
+    "engagement": "96 likes",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Малый бизнес живёт на критичных спредшитах (бронирования, платежи). AI может превращать их в защищённые паролем веб-приложения. По данным Xero — 11.9 часов в неделю в таблицах.",
+    "why_us": "Огромный необслуженный рынок SMB, которые не пишут 'I wish there was an app', но боль реальна. Грок-бот уже позволяет это делать.",
+    "revenue": "N/A",
+    "source_link": "https://x.com/ghumare64/status/2132804471470080289",
+    "source_platform": "x",
+    "engagement": "1 like, high conceptual value",
+    "score": 68
+  },
+  {
+    "type": "demand_gap",
+    "what": "Жалобы на дороговизну и лимиты Claude на G2, subscription fatigue, резкие повышения цен после поглощений (Atlassian/Loom). Люди ищут более дешёвые/гибкие альтернативы.",
+    "why_us": "Повторяемая боль по цене в отзывах, высокая платёжеспособность корпоративных пользователей, возможность для лёгких альтернатив.",
+    "revenue": "N/A",
+    "source_link": "https://www.g2.com/products/claude/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "Множество отзывов о дороговизне и лимитах",
+    "score": 70
+  }
+]

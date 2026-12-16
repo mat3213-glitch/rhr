@@ -1,0 +1,82 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "AI agent that automatically clicks through a deployed app like a first-time user, tests every button and form, and reports a list of broken things",
+    "why_us": "High explicit willingness to pay on day one, massive engagement (722 likes, 620 replies) showing recurring pain in post-deploy QA for indie/AI-built apps; easy to build with existing agent frameworks",
+    "revenue": "Would pay immediately (exact price not stated, but high intent)",
+    "source_link": "https://x.com/weswinder/status/2131161841472815605",
+    "source_platform": "x",
+    "engagement": "722 likes, 620 replies, 164k views",
+    "score": 88
+  },
+  {
+    "type": "demand_gap",
+    "what": "Simple tool to build internal team tools: handles frontend/backend, super-fast deploy, and restricted access for teammates only",
+    "why_us": "Founder building this themselves with Vercel+Neon but wants better; 59 replies indicate demand for no-code/low-code internal tools with proper access control",
+    "revenue": "Not specified, but time-saving for teams",
+    "source_link": "https://x.com/leodev/status/2132520746098524177",
+    "source_platform": "x",
+    "engagement": "84 likes, 59 replies",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Dedicated app for navigating Accra (Ghana) with trotro (shared minibuses): input location and destination to get which trotro to take and where to alight",
+    "why_us": "1045 likes on a clear local transport pain; high repeatability in emerging markets with informal transit; potential for ride-hailing/transit apps",
+    "revenue": "Potential freemium or ads; rides expensive so high willingness to pay for better info",
+    "source_link": "https://x.com/JoyBarson/status/2130640127537877045",
+    "source_platform": "x",
+    "engagement": "1045 likes, 41 replies, 51k views",
+    "score": 75
+  },
+  {
+    "type": "revenue_report",
+    "what": "PlugKit (social media automation for Claude/ChatGPT) hit ~$18.4k MRR in 100 days from $0, with 354 active subs and record 17 new paying customers in one day",
+    "why_us": "Concrete growth path for AI-powered social tools; distribution-driven (secret channel + search), shows product-market fit in automation space",
+    "revenue": "$18,436/mo MRR",
+    "source_link": "https://x.com/AntoineBlanco99/status/2132870222965035143",
+    "source_platform": "x",
+    "engagement": "56 likes, 27 replies",
+    "score": 82
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Autonomous AI agent (Sauron/hermes) running an app to $2.5k/mo with no marketing: daily crash fixes, retention optimization, ASO/SEO, App Store ratings",
+    "why_us": "Proof of AI agents handling ops and growth for mobile apps; ceiling until marketing needed, but strong signal for agent-driven micro-SaaS",
+    "revenue": "$2,500/mo",
+    "source_link": "https://x.com/frederickjames/status/2132464555163083148",
+    "source_platform": "x",
+    "engagement": "1061 likes on original, 48 on quote",
+    "score": 78
+  },
+  {
+    "type": "revenue_report",
+    "what": "$150k Hackathon by Marc Lou: 7898 participants, $904k total revenue generated in 30 days, 312 people made money (11 made $10k+)",
+    "why_us": "Shows scale of AI-enabled building; many marketing/sales, photo/video, productivity tools shipped and monetized quickly",
+    "revenue": "$904,130 total (across participants)",
+    "source_link": "https://x.com/marclou/status/2133165997481976078",
+    "source_platform": "x",
+    "engagement": "138 likes, 74 replies",
+    "score": 70
+  },
+  {
+    "type": "demand_gap",
+    "what": "AlternativeTo now charges ~$5 priority fee for listing review; free queue has thousands of apps and may never be reviewed — pain for small SaaS discoverability",
+    "why_us": "AI search relies on directories; small tools struggle to get listed without paying; opportunity for free/open alternative directories or AI-native discovery",
+    "revenue": "$5 one-time for priority (not for approval)",
+    "source_link": "https://www.reddit.com/r/SaaS/comments/1ya8rkz/alternativeto_now_charges_to_get_your_listing/",
+    "source_platform": "other",
+    "engagement": "High discussion on Reddit r/SaaS",
+    "score": 68
+  },
+  {
+    "type": "demand_gap",
+    "what": "ComfyUI Cloud / AI image generation: users complain cloud options and credits are too expensive, steep learning curve for beginners",
+    "why_us": "Recurring complaint on G2 about pricing for AI creative tools; opportunity for cheaper, simpler hosted alternatives or better free tiers",
+    "revenue": "Users paying hundreds upfront then hitting credit limits",
+    "source_link": "https://www.g2.com/products/comfyui/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "Multiple 4-5 star reviews citing pricing as dislike",
+    "score": 65
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "AI agent that automatically clicks through a deployed app like a first-time user, tests every button and form, and reports everything that broke or is confusing.",
+    "why_us": "High explicit willingness to pay ('I would pay for this on day one'), 722 likes + 622 replies showing strong demand for automated QA/UX testing that current tools don't cover well for indie/solo builders.",
+    "revenue": "Potential $20-50/mo per user or usage-based; validated willingness to pay",
+    "source_link": "https://x.com/weswinder/status/2131161841472815605",
+    "source_platform": "x",
+    "engagement": "722 likes, 622 replies, 608 bookmarks",
+    "score": 88
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Three AI API wrapper products (PromptShield for rate limiting/caching, ModelRouter for auto model selection, OutputGuard for filtering) generating combined $4,200 MRR with ~$3,876 net profit.",
+    "why_us": "Concrete example of micro-SaaS AI wrappers reaching solid four-figure MRR with low costs (~$214/mo infra), high margins, built by one person in 9 months.",
+    "revenue": "$4,200/mo",
+    "source_link": "https://dev.to/hopkins_jesse_cdb68cfa22c/how-i-make-4200month-with-ai-api-wrappers-complete-breakdown-no-bs-149p",
+    "source_platform": "other",
+    "engagement": "Article with full breakdown and metrics",
+    "score": 82
+  },
+  {
+    "type": "automation",
+    "what": "AirTrackBot Telegram bot for cheap flight search and price tracking. 2M users, $12/year premium + Skyscanner affiliate commissions.",
+    "why_us": "Proven Telegram bot monetization model: massive organic growth, very high margins (~97%), low pricing works for global (esp. emerging market) users, zero employees.",
+    "revenue": "$7,000–$8,000/mo",
+    "source_link": "https://www.profitablefounder.xyz/blog/telegram-bot-business",
+    "source_platform": "other",
+    "engagement": "Multiple case studies, Starter Story, founder posts",
+    "score": 80
+  },
+  {
+    "type": "defi_yield",
+    "what": "USDC strategies on Base chain via Harvest Finance offering up to 15.62% APY (USDC 40 Acres), with several stable options in the 5%+ range.",
+    "why_us": "Live, trackable high-yield opportunities on a major L2 (Base) with real TVL; useful for yield comparison tools or automated allocation products.",
+    "revenue": "15.62% APY",
+    "source_link": "https://harvest.finance/base",
+    "source_platform": "other",
+    "engagement": "Live data updated daily",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "Simple tool to build and deploy internal team tools (frontend + backend + auth + hosting) much faster than current Vercel + Neon setups.",
+    "why_us": "Specific pain from a builder doing it manually; 84 likes and discussion around better DX for internal tools, which are a large underserved category for small teams.",
+    "revenue": "Potential $15-30/mo per team",
+    "source_link": "https://x.com/leodev/status/2132520746098524177",
+    "source_platform": "x",
+    "engagement": "84 likes, 59 replies",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Users repeatedly complain that Claude (and similar AI tools) subscriptions and usage limits are too expensive for students, individuals, and lighter users, with limited affordable tiers.",
+    "why_us": "367+ G2 mentions of high costs; clear pricing friction in a hot category that a more accessible wrapper, usage-based alternative, or free-tier optimizer could address.",
+    "revenue": "Pricing gap opportunity",
+    "source_link": "https://www.g2.com/products/claude/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "367 mentions of high subscription costs",
+    "score": 70
+  },
+  {
+    "type": "revenue_report",
+    "what": "Postiz social media scheduler reached ~$553K MRR (from ~$17K at start of 2026), growing heavily via creators and agentic features.",
+    "why_us": "Exceptional growth case of a scheduling tool amplified by AI/agent integrations and distribution; shows the upside when a utility product hits creator marketing flywheel.",
+    "revenue": "$553K MRR",
+    "source_link": "https://www.indiehackers.com/post/numbers/a-social-media-scheduler-hit-553k-mrr-over-18x-its-30k-year-end-goal-aOxGxdGXPUmb1hy88Cpz",
+    "source_platform": "other",
+    "engagement": "Widely reported Indie Hackers / X discussion",
+    "score": 78
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Пользователи хотят приложение, которое держит в курсе конкретных новостей (пример: Jeremy Renner не в Doomsday), а не общий фид. Высокая вовлечённость поста.",
+    "why_us": "Повторяющаяся боль в персонализированных новостях/алертах по нишевым темам. Легко валидировать через комментарии 'same'.",
+    "revenue": "Потенциал $5-20/mo за премиум-алерты",
+    "source_link": "https://x.com/jbillinson/status/2133197001219010961",
+    "source_platform": "x",
+    "engagement": "1796 likes, 72 reposts",
+    "score": 85
+  },
+  {
+    "type": "revenue_report",
+    "what": "Sweatmates — приложение для партнёрских фитнес-пари (кто пропустит 3 тренировки — платит ужин). Достигло $100k MRR через год после запуска.",
+    "why_us": "Конкретные цифры микро-SaaS в нише accountability/фитнес. Подтверждает спрос на геймификацию привычек.",
+    "revenue": "$100k MRR",
+    "source_link": "https://x.com/MaxVoyage100/status/2133926528413221070",
+    "source_platform": "x",
+    "engagement": "Ревеню-апдейт с видео",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "15-летний фаундер желает инструмент для быстрого создания внутренних тулов для команды: frontend/backend, быстрый деплой, доступ только для teammates. Сейчас использует Vercel + Neon.",
+    "why_us": "Повторяющаяся боль в internal tools / no-code для команд. Высокая платёжеспособность B2B.",
+    "revenue": "Потенциал $20-100/mo на команду",
+    "source_link": "https://x.com/leodev/status/2132520746098524177",
+    "source_platform": "x",
+    "engagement": "85 likes, 59 replies",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Классическая боль: приложение, которое подписывает на сервисы, отслеживает неиспользование и автоматически отменяет продление. Показывает сэкономленные деньги. Пост Suhail с 1586 лайками.",
+    "why_us": "Высокая вовлечённость и явная готовность платить $10/mo. Subscription fatigue — тренд из отзывов.",
+    "revenue": "$10/mo явно указано",
+    "source_link": "https://x.com/Suhail/status/1299357019384680448",
+    "source_platform": "x",
+    "engagement": "1586 likes, 84 reposts",
+    "score": 80
+  },
+  {
+    "type": "demand_gap",
+    "what": "На G2 много жалоб на AI-инструменты (Meshy, Magnific, Replit, Claude): кредиты кончаются быстро, непредсказуемая цена, высокая стоимость при итерациях, халлюцинации.",
+    "why_us": "Повторяющаяся боль в usage-based pricing AI-тулов. Возможность для прозрачного/предсказуемого биллинга или лучшего контроля кредитов.",
+    "revenue": "Пользователи уже платят $20+/mo и жалуются",
+    "source_link": "https://www.g2.com/products/meshy/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "497 упоминаний high pricing на Meshy",
+    "score": 70
+  },
+  {
+    "type": "demand_gap",
+    "what": "AI meeting assistants: пользователи переключаются из-за плохого качества вывода (30%), фрикции в воркфлоу (17%), ограничений по цене/планам (16%).",
+    "why_us": "Свежие данные G2 (839 switch responses). Возможность для более надёжного/дешёвого или bot-free решения.",
+    "revenue": "Платны от $18-29/user/mo",
+    "source_link": "https://learn.g2.com/switching-ai-meeting-assistants",
+    "source_platform": "g2",
+    "engagement": "839 верифицированных switch отзывов",
+    "score": 68
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Фаундер AI wrapper (запущен 2023) сообщает, что в 2026 ревеню на всем временном максимуме благодаря раннему масштабированию и органике, несмотря на сложности с paid traffic.",
+    "why_us": "Реальный опыт AI wrapper, который выжил и растёт в 2026. Полезно для понимания timing.",
+    "revenue": "all-time high (конкретные цифры не указаны)",
+    "source_link": "https://x.com/ivesparrowai/status/2133872161274126837",
+    "source_platform": "x",
+    "engagement": "Низкие лайки, но конкретика",
+    "score": 62
+  }
+]

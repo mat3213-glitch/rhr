@@ -1,0 +1,62 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Reliable free Loom alternative that works every time, all features free, then monetize via other software or AI services. Prompted by Atlassian acquisition issues with Loom.",
+    "why_us": "Explicit 'I'd use it' + high reply/bookmark engagement; recurring pain after Atlassian takeover of Loom (price hikes, reliability); existing Cap.so response shows market validation but room for open/free superior version.",
+    "revenue": "Potential high (Loom is popular SaaS; free version + paid AI add-on)",
+    "source_link": "https://x.com/mhp_guy/status/2133975407137607719",
+    "source_platform": "x",
+    "engagement": "46 likes, 27 replies, 46 bookmarks, 17k+ views",
+    "score": 78
+  },
+  {
+    "type": "revenue_report",
+    "what": "Solo founder first mobile app hit $5k MRR: launched Feb 2026 while working 9-5, $0 on ads/influencers, 100% organic via ASO and SEO.",
+    "why_us": "Concrete organic growth numbers from side-hustle; shows ASO/SEO still viable for mobile in 2026; high willingness to pay for distribution insights.",
+    "revenue": "$5k MRR",
+    "source_link": "https://x.com/muhilarus/status/2134312087040208969",
+    "source_platform": "x",
+    "engagement": "29 likes, 9 replies, 10 bookmarks",
+    "score": 72
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Postiz (open-source social media scheduler turned agentic posting layer) grew to ~$500k+ MRR / 15k+ subs via MCP/n8n integrations as AI agents took off; verified Stripe numbers on TrustMRR.",
+    "why_us": "Massive recent growth (tens of $k MRR added in weeks); pure micro-SaaS + AI agent wrapper example; one person/small team; open source + agent hooks = template for other tools.",
+    "revenue": "~$500k-550k MRR",
+    "source_link": "https://x.com/ervinkalemi/status/2131377490300211583",
+    "source_platform": "x",
+    "engagement": "High discussion around $500k milestones",
+    "score": 88
+  },
+  {
+    "type": "demand_gap",
+    "what": "Meshy AI (image/text-to-3D) has aggressive credit system: credits burn fast on experiments/failures, no rollover, expensive for hobbyists/students/small teams; users wish for free retries or lower credit costs.",
+    "why_us": "Aggregate of 500+ G2 mentions on expensive credits/subscriptions; clear willingness to pay for better pricing or alternatives; AI generation tools have high demand but friction on pricing.",
+    "revenue": "Potential $20+/mo plans or usage-based alternative",
+    "source_link": "https://www.g2.com/products/meshy/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "511 mentions of expensive plans/credits",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "Post-Atlassian acquisition, Loom users report sudden price increases (e.g. $11 to $18 or 20x for teams), reliability issues, and forced upgrades; demand for independent alternatives.",
+    "why_us": "Multiple 1-star Trustpilot reviews on Atlassian/Loom; ties into X demand for free reliable Loom alt; payment-capable B2B/prosumer users frustrated by acquisition.",
+    "revenue": "High (existing Loom users willing to switch)",
+    "source_link": "https://www.trustpilot.com/review/atlassian.com",
+    "source_platform": "trustpilot",
+    "engagement": "Multiple detailed 1-star reviews on price jumps",
+    "score": 70
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Founder removed Vercel, Sentry, Mixpanel, PostHog from stack because agents needed custom features only in expensive Enterprise plans; cheaper/faster to build own replacements. 95% of SaaS at risk.",
+    "why_us": "High engagement (269 likes); signals shift to AI agents building custom tools over paying for bloated SaaS; opportunity for lightweight AI-native alternatives or agent-friendly tools.",
+    "revenue": "Cost savings + potential for new micro-tools",
+    "source_link": "https://x.com/phuctm97/status/2127730410960658743",
+    "source_platform": "x",
+    "engagement": "269 likes, 72 replies, 128 bookmarks, 97k views",
+    "score": 82
+  }
+]

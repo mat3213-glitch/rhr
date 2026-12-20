@@ -1,23 +1,13 @@
 [
   {
     "type": "demand_gap",
-    "what": "Reliable free Loom alternative that works every time, all features free, then monetize via other software or AI services. Prompted by Atlassian acquisition issues with Loom.",
-    "why_us": "Explicit 'I'd use it' + high reply/bookmark engagement; recurring pain after Atlassian takeover of Loom (price hikes, reliability); existing Cap.so response shows market validation but room for open/free superior version.",
-    "revenue": "Potential high (Loom is popular SaaS; free version + paid AI add-on)",
-    "source_link": "https://x.com/mhp_guy/status/2133975407137607719",
+    "what": "Indie SaaS founders complain that Stripe effective fees reach 8.5%+ (vs advertised 3%) due to non-EU cards, FX conversion, PayPal, dispute fees; after Lemon Squeezy acquisition, no good alternatives.",
+    "why_us": "High-engagement specific payment pain from a founder launching a mobile app; 84 likes, 46 replies, detailed breakdown; solvency high as it's revenue-eating.",
+    "revenue": "Potential high-margin alternative payment processor or merchant-of-record for micro-SaaS",
+    "source_link": "https://x.com/denisyurchak/status/2133902559597167093",
     "source_platform": "x",
-    "engagement": "46 likes, 27 replies, 46 bookmarks, 17k+ views",
-    "score": 78
-  },
-  {
-    "type": "revenue_report",
-    "what": "Solo founder first mobile app hit $5k MRR: launched Feb 2026 while working 9-5, $0 on ads/influencers, 100% organic via ASO and SEO.",
-    "why_us": "Concrete organic growth numbers from side-hustle; shows ASO/SEO still viable for mobile in 2026; high willingness to pay for distribution insights.",
-    "revenue": "$5k MRR",
-    "source_link": "https://x.com/muhilarus/status/2134312087040208969",
-    "source_platform": "x",
-    "engagement": "29 likes, 9 replies, 10 bookmarks",
-    "score": 72
+    "engagement": "84 likes, 46 replies, 39 bookmarks, 11k views",
+    "score": 88
   },
   {
     "type": "ai_wrapper",
@@ -30,6 +20,46 @@
     "score": 88
   },
   {
+    "type": "ai_wrapper",
+    "what": "Founder removed Vercel, Sentry, Mixpanel, PostHog from stack because agents needed custom features only in expensive Enterprise plans; cheaper/faster to build own replacements. 95% of SaaS at risk.",
+    "why_us": "High engagement (269 likes); signals shift to AI agents building custom tools over paying for bloated SaaS; opportunity for lightweight AI-native alternatives or agent-friendly tools.",
+    "revenue": "Cost savings + potential for new micro-tools",
+    "source_link": "https://x.com/phuctm97/status/2127730410960658743",
+    "source_platform": "x",
+    "engagement": "269 likes, 72 replies, 128 bookmarks, 97k views",
+    "score": 82
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Solo founder reports $4,200/mo recurring from three thin AI API wrappers (PromptShield rate-limit/cache, ModelRouter, OutputGuard) built on Node/Redis, total costs ~$214/mo.",
+    "why_us": "Specific product names, pricing ($49-$199), margins, and infrastructure details; demonstrates viable micro-AI-SaaS model.",
+    "revenue": "$4,200/mo",
+    "source_link": "https://dev.to/hopkins_jesse_cdb68cfa22c/how-i-make-4200month-with-ai-api-wrappers-complete-breakdown-no-bs-149p",
+    "source_platform": "other",
+    "engagement": "DEV Community post",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "Reliable free Loom alternative that works every time, all features free, then monetize via other software or AI services. Prompted by Atlassian acquisition issues with Loom.",
+    "why_us": "Explicit 'I'd use it' + high reply/bookmark engagement; recurring pain after Atlassian takeover of Loom (price hikes, reliability); existing Cap.so response shows market validation but room for open/free superior version.",
+    "revenue": "Potential high (Loom is popular SaaS; free version + paid AI add-on)",
+    "source_link": "https://x.com/mhp_guy/status/2133975407137607719",
+    "source_platform": "x",
+    "engagement": "46 likes, 27 replies, 46 bookmarks, 17k+ views",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "Indie iOS developers frustrated by Apple's App Review: unpredictable delays (8 days), erroneous rejections for already-approved IAPs, no accountability or fast-track, while taking 15-30% cut.",
+    "why_us": "Detailed real founder experience with revenue impact; 68 likes; recurring pain for app store developers.",
+    "revenue": "Tools for App Store review monitoring, appeal automation, or alternative distribution",
+    "source_link": "https://x.com/itsbongoo/status/2132948764004598271",
+    "source_platform": "x",
+    "engagement": "68 likes, 29 replies, 22 bookmarks, 11k views",
+    "score": 75
+  },
+  {
     "type": "demand_gap",
     "what": "Meshy AI (image/text-to-3D) has aggressive credit system: credits burn fast on experiments/failures, no rollover, expensive for hobbyists/students/small teams; users wish for free retries or lower credit costs.",
     "why_us": "Aggregate of 500+ G2 mentions on expensive credits/subscriptions; clear willingness to pay for better pricing or alternatives; AI generation tools have high demand but friction on pricing.",
@@ -38,6 +68,26 @@
     "source_platform": "g2",
     "engagement": "511 mentions of expensive plans/credits",
     "score": 75
+  },
+  {
+    "type": "revenue_report",
+    "what": "SaaS founder announces crossing $3,000 MRR, already 30% to $10k goal; previous update at $2.9k.",
+    "why_us": "Concrete verified-looking growth signal from active indie; 77 likes; shows traction possible in current market.",
+    "revenue": "$3k MRR",
+    "source_link": "https://x.com/TusharKapil003/status/2134554045784502431",
+    "source_platform": "x",
+    "engagement": "77 likes, 39 replies",
+    "score": 72
+  },
+  {
+    "type": "revenue_report",
+    "what": "Solo founder first mobile app hit $5k MRR: launched Feb 2026 while working 9-5, $0 on ads/influencers, 100% organic via ASO and SEO.",
+    "why_us": "Concrete organic growth numbers from side-hustle; shows ASO/SEO still viable for mobile in 2026; high willingness to pay for distribution insights.",
+    "revenue": "$5k MRR",
+    "source_link": "https://x.com/muhilarus/status/2134312087040208969",
+    "source_platform": "x",
+    "engagement": "29 likes, 9 replies, 10 bookmarks",
+    "score": 72
   },
   {
     "type": "demand_gap",
@@ -50,13 +100,33 @@
     "score": 70
   },
   {
-    "type": "ai_wrapper",
-    "what": "Founder removed Vercel, Sentry, Mixpanel, PostHog from stack because agents needed custom features only in expensive Enterprise plans; cheaper/faster to build own replacements. 95% of SaaS at risk.",
-    "why_us": "High engagement (269 likes); signals shift to AI agents building custom tools over paying for bloated SaaS; opportunity for lightweight AI-native alternatives or agent-friendly tools.",
-    "revenue": "Cost savings + potential for new micro-tools",
-    "source_link": "https://x.com/phuctm97/status/2127730410960658743",
+    "type": "demand_gap",
+    "what": "Users on G2 repeatedly complain about high subscription costs, credit burn, and usage limits for AI tools (Claude: 373 mentions costly; Meshy: 511 expensive credits that run out; Replit: 67 high costs, unpredictable).",
+    "why_us": "Aggregated high-volume review complaints on major platforms; shows ongoing pricing friction in AI tooling market.",
+    "revenue": "Cheaper AI access layers, credit management, or alternative model routing",
+    "source_link": "https://www.g2.com/products/claude/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "Hundreds of review mentions across products",
+    "score": 68
+  },
+  {
+    "type": "demand_gap",
+    "what": "Massive price hikes after Bending Spoons acquisitions (Evernote ~3.5x, Harvest 20x, Vimeo 13x); customers calling it betrayal and waste of money on Trustpilot.",
+    "why_us": "Pattern of post-acquisition gouging creates demand for stable, fair-priced alternatives in note-taking, time-tracking, video.",
+    "revenue": "Stable alternative products in acquired categories",
+    "source_link": "https://www.trustpilot.com/review/bendingspoons.com",
+    "source_platform": "trustpilot",
+    "engagement": "Multiple detailed 1-star style complaints",
+    "score": 65
+  },
+  {
+    "type": "demand_gap",
+    "what": "Someone should build a little desktop app that pulls art directly from ETH and Tezos wallets and rotates it throughout the day (full res, native animations, no marketplace UI). Explicitly 'I'd pay for that'.",
+    "why_us": "Niche but clear willingness-to-pay signal for crypto-native art display tool; low competition likely.",
+    "revenue": "One-time or subscription desktop app for NFT/crypto art collectors",
+    "source_link": "https://x.com/MaxArt_eth/status/2134550072461348965",
     "source_platform": "x",
-    "engagement": "269 likes, 72 replies, 128 bookmarks, 97k views",
-    "score": 82
+    "engagement": "4 likes",
+    "score": 62
   }
 ]

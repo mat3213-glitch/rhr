@@ -1,0 +1,82 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Complete subscription cancellation and management tool that covers all billing platforms (Apple, Google Play, PayPal, banks, app stores) in one place. Existing tools like Rocket Money are incomplete for many providers.",
+    "why_us": "High recurring pain from subscription fatigue; average American wastes ~$350/year on unused subs. Multiple sources show demand for unified cancellation across platforms.",
+    "revenue": "Potential $5-15/mo per user; market has proven willingness to pay for cancellation services",
+    "source_link": "https://interexy.com/app-ideas-that-dont-exist-yet",
+    "source_platform": "other",
+    "engagement": "Article aggregating complaints; related surveys show 39% experience subscription fatigue",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "Local/privacy-first offline tools (especially productivity, photo search, note-taking) without cloud dependency or login. ~7% of 'I wish there was an app' requests explicitly ask for offline-first or privacy-focused versions.",
+    "why_us": "Subscription fatigue + privacy concerns create clear demand for local alternatives to popular cloud SaaS. High willingness to pay in self-improvement and productivity niches.",
+    "revenue": "One-time purchase or low monthly ($5-10) models work well for local apps",
+    "source_link": "https://x.com/om_patel5/status/2010166793487163890",
+    "source_platform": "x",
+    "engagement": "209 likes, 309 bookmarks, 20 replies",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Better AI meeting assistants with accurate transcripts, structured summaries, reliable speaker attribution, and action items that don't require manual rewriting. Poor AI output quality is the #1 reason (30%) users switch tools according to G2.",
+    "why_us": "839 switch responses on G2 highlight quality gaps. Competitors like Fathom, Fireflies succeed by fixing specific pain points. High B2B willingness to pay.",
+    "revenue": "$18-20/user/month typical for paid plans",
+    "source_link": "https://learn.g2.com/switching-ai-meeting-assistants",
+    "source_platform": "g2",
+    "engagement": "Based on 839 verified G2 switch responses",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "Hotel booking comparison tool that shows true total price including taxes and full cancellation policy details across sources (web + app, different countries). Current group-chat comparisons fail due to hidden taxes and unclear free cancellation terms.",
+    "why_us": "Real traveler pain with high engagement; people explicitly say they'd pay extra for clarity on cancellation. AI agent + live web data could solve it.",
+    "revenue": "Affiliate commissions or freemium with premium comparison features",
+    "source_link": "https://x.com/Widmdge/status/2134823920226193823",
+    "source_platform": "x",
+    "engagement": "237 likes, 126 replies",
+    "score": 68
+  },
+  {
+    "type": "revenue_report",
+    "what": "Jetwriter AI (Chrome extension for AI email replies, started as ChatGPT Writer for Gmail) currently at ~$8,600 in last 30 days, down from $26,300/mo peak in Apr 2025. Solo founder product.",
+    "why_us": "Verified Stripe revenue via Indie Hackers. Shows real AI micro-SaaS numbers and volatility; email tools still generate revenue despite competition.",
+    "revenue": "$8,600 last 30 days (down 67% from peak)",
+    "source_link": "https://x.com/ProofOfIncomeAI/status/2135009903697637849",
+    "source_platform": "x",
+    "engagement": "Verified data post",
+    "score": 65
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Multiple AI wrappers generating real revenue: Chatbase ~$864k MRR, Draft AI ~$24.5k MRR, Sleek ~$23.2k, Backlinker AI ~$22.5k, fastwrite.io ~$15k, Taja AI ~$15k. Median AI wrapper earner is low (~$190), but top ones prove the model works when focused.",
+    "why_us": "TrustMRR / public data shows wrappers can scale. Opportunity in niche verticals (SEO content, customer chat, specific workflows) rather than general tools.",
+    "revenue": "Top examples $10k-$864k MRR; median earner ~$190",
+    "source_link": "https://stealwhatworks.com/blogs/news/ai-wrappers-over-10k-month-now",
+    "source_platform": "other",
+    "engagement": "Aggregated verified revenue data",
+    "score": 70
+  },
+  {
+    "type": "demand_gap",
+    "what": "Typeform and similar form builders lack basic features (email notifications, branding removal, multi-file upload) on mid-tier paid plans, forcing upgrades or third-party tools. Users paying €40+/mo still complain about missing essentials.",
+    "why_us": "Recurring complaint pattern on Trustpilot. Opportunity for a simpler, more complete form tool or add-on that covers the gaps at lower price.",
+    "revenue": "Competing tools charge $20-50/mo; users already paying high amounts",
+    "source_link": "https://www.trustpilot.com/reviews/6a3d091fc88b47eef9a817a8",
+    "source_platform": "trustpilot",
+    "engagement": "1-star review detailing specific missing features",
+    "score": 62
+  },
+  {
+    "type": "demand_gap",
+    "what": "Local native photo organization and natural language search on Mac without uploading photos to the cloud. Users want Google Photos-style semantic search but private and offline.",
+    "why_us": "Direct expression of demand for privacy-first local AI. On-device models make this feasible now; waitlist interest shown.",
+    "revenue": "One-time or subscription for advanced local AI features",
+    "source_link": "https://x.com/dharminnagar/status/2134986572873560413",
+    "source_platform": "x",
+    "engagement": "25 likes, waitlist mentioned",
+    "score": 60
+  }
+]

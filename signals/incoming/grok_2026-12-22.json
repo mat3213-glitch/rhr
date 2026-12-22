@@ -1,0 +1,62 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Claude (and Claude Code) users repeatedly hit restrictive weekly/message usage limits mid-task and find subscriptions expensive for intensive coding/research work; hundreds of G2 mentions of limits interrupting flow and high costs for heavy users.",
+    "why_us": "High-volume recurring pain across G2/Capterra reviews; clear willingness to pay for higher limits or better value alternatives that don't force mid-session waits.",
+    "revenue": "Potential high ARPU given professional/coding use cases",
+    "source_link": "https://www.g2.com/products/claude/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "733 mentions for usage limits, 372 for high costs; similar on Capterra",
+    "score": 85
+  },
+  {
+    "type": "demand_gap",
+    "what": "Lovable users report high spend ($2k-$6k+) with frequent outages, technical failures, black screens, unreliable production apps, and poor support; many seeking stable alternatives for real-user apps (e.g. Reddit threads on switching from Lovable).",
+    "why_us": "Multiple verified 1-star Trustpilot reviews with concrete dollar amounts lost; explicit demand for more reliable no-code/AI app builders for production use.",
+    "revenue": "Users already spending thousands; high willingness to pay for reliability",
+    "source_link": "https://www.trustpilot.com/review/lovable.dev?stars=1",
+    "source_platform": "trustpilot",
+    "engagement": "Multiple detailed 1-star reviews citing $6,014 and €2,195 spend with outages; ongoing",
+    "score": 88
+  },
+  {
+    "type": "demand_gap",
+    "what": "Demand for a reliable, free or cheap Loom alternative that 'actually works every time'; indie builders launching cheap/lifetime alternatives (e.g. Cap with thousands of migrations, Showthrough at $29 lifetime).",
+    "why_us": "Explicit 'someone should build' posts with engagement; existing partial solutions validating the gap; high-volume screen recording use case.",
+    "revenue": "Existing alts reaching paying users; Cap has enterprise seats",
+    "source_link": "https://x.com/koerner__office/status/2133975407137607719",
+    "source_platform": "x",
+    "engagement": "Idea post ~50 likes + replies; Cap response notes thousands of migrations and millions of downloads",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "Indie iOS/Mac developers frustrated by Apple's unpredictable App Review process: long waits, erroneous rejections (e.g. for already-approved IAPs), no accountability or fast resolution, disrupting launches and revenue.",
+    "why_us": "Detailed high-engagement complaint highlighting systemic pain for solo founders whose business depends on the App Store.",
+    "revenue": "Affects revenue-generating apps; potential for tools/services around review monitoring or alternative distribution",
+    "source_link": "https://x.com/itsbongoo/status/2132948764004598271",
+    "source_platform": "x",
+    "engagement": "68 likes, 29 replies, 23 bookmarks on detailed post",
+    "score": 72
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Multiple AI wrappers / GPT-style tools generating $10k-$25k+ MRR: e.g. Draft AI ~$24.5k MRR, Sleek ~$23.2k, Backlinker AI ~$22.5k, fastwrite.io ~$15k, Taja AI ~$15k; Chatbase much higher.",
+    "why_us": "Concrete revenue proof that focused AI wrappers (content, SEO, slides, etc.) can reach meaningful MRR even with small customer bases.",
+    "revenue": "$15k-$25k MRR for several; higher outliers exist",
+    "source_link": "https://stealwhatworks.com/blogs/news/ai-wrappers-over-10k-month-now",
+    "source_platform": "other",
+    "engagement": "Aggregated verified revenue data from multiple products",
+    "score": 70
+  },
+  {
+    "type": "revenue_report",
+    "what": "AI wrapper median MRR is low (~$190), but 5%+ reach $10k+ and a few hit $100k+; overall AI-tagged products have similar or slightly better median than non-AI SaaS.",
+    "why_us": "Data-backed view on realistic outcomes for micro-SaaS AI wrappers, useful for filtering high-potential niches.",
+    "revenue": "Median ~$190 MRR; top performers $10k-$100k+",
+    "source_link": "https://bigideasdb.com/ai-wrapper-business-model",
+    "source_platform": "other",
+    "engagement": "Large dataset of 1,350+ AI startups with verified revenue",
+    "score": 65
+  }
+]

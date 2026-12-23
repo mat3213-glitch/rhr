@@ -1,0 +1,82 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Screenshot manager with proper Unicode/diacritic-aware search (e.g. type 'Da Nang' to find files saved as 'Đà Nẵng'). User explicitly says they'd pay for this tiny feature in tools they already use.",
+    "why_us": "High-specificity pain with willingness-to-pay signal. Open-source opportunity or micro-feature for existing screenshot tools. 122 likes + 109 replies shows engagement.",
+    "revenue": "Micro-SaaS or paid plugin potential $5-20/mo or one-time tips",
+    "source_link": "https://x.com/duongphat99/status/2135538653283926381",
+    "source_platform": "x",
+    "engagement": "122 likes, 109 replies",
+    "score": 78
+  },
+  {
+    "type": "revenue_report",
+    "what": "ChatSEO (SEO tool for creators) crossed ~$50k MRR (from €46k) after 11 months, mostly organic (YouTube, LinkedIn, X). Founder shared full channel breakdown, pricing experiments (ARPU +30%), and churn reduction from 40% to 10%.",
+    "why_us": "Verified high-growth bootstrapped SaaS with detailed playbook. Shows content + organic distribution works for SEO tools. Real numbers and Stripe proof linked in threads.",
+    "revenue": "$50k MRR / ~$600k ARR",
+    "source_link": "https://x.com/NicholasDulait/status/2129143644829401168",
+    "source_platform": "x",
+    "engagement": "High (multiple follow-up posts with charts)",
+    "score": 85
+  },
+  {
+    "type": "revenue_report",
+    "what": "TrustMRR (verified startup revenue database by Marc Lou) at $16-18k MRR, $450k+ all-time. Solo-built, turns revenue transparency into a marketplace for buying/selling micro-SaaS.",
+    "why_us": "Meta-signal for the indie SaaS market itself. Demonstrates demand for verified revenue data and exit opportunities for small tools.",
+    "revenue": "$16-18k MRR",
+    "source_link": "https://trustmrr.com/startup/trustmrr",
+    "source_platform": "other",
+    "engagement": "Public verified listing, 400k+ monthly visitors mentioned",
+    "score": 82
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "AI career site for AI trainers built with Claude Code generated ~$39k in first year. Small Mac desktop naming utility (SpaceJump) hit $10.4k revenue on TrustMRR from one-time purchases.",
+    "why_us": "Concrete examples of AI-assisted micro-products generating real revenue without massive audiences. Shows 'build with Claude in hours' + distribution works.",
+    "revenue": "$39k first year / $10.4k lifetime",
+    "source_link": "https://x.com/makefunai/status/2135383758165700942",
+    "source_platform": "x",
+    "engagement": "Hundreds of likes on spotlight posts",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Reliable free Loom alternative that 'actually works every time'. Multiple users request open-source, stable screen recording with editing. Cap.app is responding and gaining migrations.",
+    "why_us": "Recurring complaint about existing tools (reliability, pricing, privacy). Clear migration demand. High engagement on the idea post.",
+    "revenue": "Freemium + pro seats potential (Cap already has enterprise)",
+    "source_link": "https://x.com/koerner__office/status/2133975407137607719",
+    "source_platform": "x",
+    "engagement": "50+ likes on original, 138 on reply + replies",
+    "score": 70
+  },
+  {
+    "type": "demand_gap",
+    "what": "AI meeting assistants: users switch due to poor AI quality (30%), workflow friction (17%), and price/plan constraints (16%). Free tiers with hard caps (30-min meetings, storage, seat minimums) are a major pain.",
+    "why_us": "Data from 839 G2 switch stories. Clear opportunities for better accuracy, no-bot capture, or fairer pricing/quotas in the meeting notes space.",
+    "revenue": "Existing market $20+/user/mo; freemium wedge possible",
+    "source_link": "https://learn.g2.com/switching-ai-meeting-assistants",
+    "source_platform": "g2",
+    "engagement": "839 verified switch responses analyzed",
+    "score": 75
+  },
+  {
+    "type": "revenue_report",
+    "what": "Solo founder hit 20k MRR on a dating app after layoff, ad account issues, and high churn. Reached first marriage from the app. Full monthly timeline shared.",
+    "why_us": "Realistic indie founder journey with actual MRR milestones despite setbacks. Shows paid acquisition + retention fixes can work in consumer apps.",
+    "revenue": "$20k MRR",
+    "source_link": "https://x.com/asapmohan/status/2135462313347915989",
+    "source_platform": "x",
+    "engagement": "Low likes but detailed personal report",
+    "score": 65
+  },
+  {
+    "type": "demand_gap",
+    "what": "Subscription fatigue and 'too expensive' complaints dominate reviews for tools like Grammarly, Magnific, Things, ChatGPT/OpenAI higher tiers. Users want intermediate pricing tiers or better free/paid balance.",
+    "why_us": "Recurring pattern across G2/Capterra/Trustpilot. Opportunity for lower-priced or usage-based alternatives in writing, image upscaling, and productivity tools.",
+    "revenue": "Existing tools $12-30/mo; room for $5-15/mo competitors",
+    "source_link": "https://www.g2.com/products/grammarly/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "Hundreds of mentions of 'too expensive'",
+    "score": 68
+  }
+]

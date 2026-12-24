@@ -1,0 +1,72 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "Medical escort / post-sedation responsible adult service for people without local support after procedures requiring a driver/companion. High engagement Reddit threads (thousands of upvotes) highlight the gap; existing services like MyFredy and Serenity Ride exist but demand remains strong and fragmented.",
+    "why_us": "Proven repeated demand on Reddit with high engagement; regulatory/medical necessity creates sticky paid market; local marketplace or app could scale with verification.",
+    "revenue": "Existing services charge per trip; potential $10-50k/mo in dense cities based on volume.",
+    "source_link": "https://engaggit.com/blog/app-ideas-2026-10-09",
+    "source_platform": "forum",
+    "engagement": "2483 upvotes on originating Reddit thread",
+    "score": 85
+  },
+  {
+    "type": "revenue_report",
+    "what": "Postiz (open-source social media scheduler) hit ~$574k MRR verified on TrustMRR / Stripe as of Dec 23 2026, with rapid growth including +$25k MRR in one week; founder notes trials down but revenue climbing.",
+    "why_us": "Concrete verified revenue numbers from indie founder; shows open-source + paid features model working at scale; AI agents as potential customer segment mentioned.",
+    "revenue": "$574k MRR",
+    "source_link": "https://theaireceipts.com/blog/",
+    "source_platform": "other",
+    "engagement": "Founder public updates + TrustMRR verification",
+    "score": 90
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "Multiple AI wrappers (Draft AI ~$24.5k MRR, Sleek ~$23k, Backlinker AI ~$22.5k, fastwrite.io ~$15k, Taja AI ~$15k) verified above $10k MRR; Chatbase at $864k MRR as scaled example. Median AI product ~$190 MRR but top performers prove viability.",
+    "why_us": "Real revenue data from TrustMRR-style trackers shows wrappers can hit solid MRR if niche-focused; API cost management is key differentiator.",
+    "revenue": "$15k-$25k MRR for mid-tier examples",
+    "source_link": "https://stealwhatworks.com/blogs/news/ai-wrappers-over-10k-month-now",
+    "source_platform": "other",
+    "engagement": "Multiple verified listings",
+    "score": 78
+  },
+  {
+    "type": "demand_gap",
+    "what": "Aggressive price increases on established tools like Harvest (time tracking) causing mass churn: users report 5x-10x hikes (e.g. $69/mo to $821, or $1k/yr to $13-20k/yr) with short notice, leading to Trustpilot complaints and seeking alternatives.",
+    "why_us": "Clear pain with willingness to switch; opportunity for transparent, reasonably priced alternative focused on freelancers/SMBs.",
+    "revenue": "Harvest was profitable pre-hike; alternatives can capture switching volume.",
+    "source_link": "https://jp.trustpilot.com/review/www.harvestapp.com",
+    "source_platform": "trustpilot",
+    "engagement": "Multiple detailed negative reviews with specific numbers",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "Users on G2 and elsewhere complain ChatGPT/Grammarly premium feels too expensive for students/individuals; desire for mid-tier plans or better value; context loss and generic answers also frequent.",
+    "why_us": "High volume of reviews mentioning cost; validated willingness to pay but sensitivity to pricing; niche wrappers or specialized tools can undercut.",
+    "revenue": "Existing tools generate high revenue; price-sensitive segments underserved.",
+    "source_link": "https://www.g2.com/products/chatgpt/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "Hundreds of mentions of expense in reviews",
+    "score": 68
+  },
+  {
+    "type": "revenue_report",
+    "what": "AbMaxx (AI abs coach app) at $29.2k MRR from 8,321 subscriptions, verified via RevenueCat/TrustMRR (Dec 23 2026); December already beating November.",
+    "why_us": "Niche fitness AI app with solid verified numbers; shows vertical AI wrappers can work with subscriptions.",
+    "revenue": "$29.2k MRR",
+    "source_link": "https://theaireceipts.com/blog/",
+    "source_platform": "other",
+    "engagement": "Verified payment data",
+    "score": 82
+  },
+  {
+    "type": "demand_gap",
+    "what": "Aggregated HN data shows persistent demand for privacy-focused, local/self-hosted alternatives to ad-driven products (browser, email, search, OS without junk); 46 of top 100 requests prefer ownership over AI features. Many tools launched but demand continues.",
+    "why_us": "Long-term, high-volume signal from HN comments; privacy + ownership is recurring theme with payment willingness expressed.",
+    "revenue": "People explicitly say they'd pay for ad-free versions.",
+    "source_link": "https://dir.md/stillunbuilt.shiptiffin.app/",
+    "source_platform": "hn",
+    "engagement": "63k+ comments analyzed, thousands of software requests",
+    "score": 72
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "type": "demand_gap",
+    "what": "AI agent that automatically clicks through a deployed app like a first-time user, testing every button/form and reporting everything that breaks. Explicit willingness to pay immediately.",
+    "why_us": "High-engagement explicit pain with payment intent; automated QA for indie/SaaS builders is a clear gap as more people ship with AI.",
+    "revenue": "Would pay on day one (stated); potential $10-50/mo per user or usage-based",
+    "source_link": "https://x.com/weswinder/status/2131161841472815605",
+    "source_platform": "x",
+    "engagement": "721 likes, 165k views, 620 replies",
+    "score": 82
+  },
+  {
+    "type": "demand_gap",
+    "what": "Project management / SaaS tools with transparent billing, no surprise seat charges, easy downgrades, clear trial terms. Strong pattern of complaints against Asana (overcharging, auto-adding seats, locking work behind paywall after trial).",
+    "why_us": "Recurring 1-star Trustpilot complaints on billing traps show willingness to switch; opportunity for honest alternative or billing transparency layer.",
+    "revenue": "Users paying $10-30/seat/mo currently; churn risk high on bad experiences",
+    "source_link": "https://www.trustpilot.com/review/www.asana.com",
+    "source_platform": "trustpilot",
+    "engagement": "Multiple recent 1-star reviews citing unexpected charges and poor support; overall poor rating on money aspects",
+    "score": 75
+  },
+  {
+    "type": "demand_gap",
+    "what": "Better mid-tier or more flexible usage limits / pricing for Claude, ChatGPT, Gemini, Claude Code. Users complain about restrictive weekly/monthly caps interrupting work and high cost for intensive use.",
+    "why_us": "High volume of G2 mentions (100+ for limits/expensive); developers and power users are paying customers seeking alternatives or routers.",
+    "revenue": "Existing plans $20-200+/mo; demand for intermediate tiers or cost control",
+    "source_link": "https://www.g2.com/products/anthropic-claude-code/reviews?qs=pros-and-cons",
+    "source_platform": "g2",
+    "engagement": "131 mentions of restrictive usage limits, 101 of expensive frequent use on Claude Code alone",
+    "score": 70
+  },
+  {
+    "type": "revenue_report",
+    "what": "Postiz: agentic social media scheduler (open-source + hosted). Grew rapidly by integrating with AI agents (MCP, n8n etc.) and content distribution.",
+    "why_us": "Proven model of making a tool agent-friendly drives massive growth; relevant for AI wrappers and automation category.",
+    "revenue": "~$580k MRR / ~$6M ARR, 16k+ subs, verified Stripe on TrustMRR; from ~$20k earlier in year",
+    "source_link": "https://trustmrr.com/startup/postiz",
+    "source_platform": "other",
+    "engagement": "Founder posts on X with high visibility; TrustMRR ranking",
+    "score": 88
+  },
+  {
+    "type": "demand_gap",
+    "what": "True AI chief of staff: proactive, has access to computer/phone/everything, not just another inbox assistant. Also AI brains that talk to each other, unifier of multiple AI tools, and intelligent token router to control costs.",
+    "why_us": "Articulated by experienced builder (ex-Startmate CEO); aligns with common complaints about fragmented AI tools and rising token costs.",
+    "revenue": "Potential high ARPU for personal/prosumer AI productivity tools ($20-100/mo)",
+    "source_link": "https://www.startmate.com/writing/the-ai-startups-someone-should-build",
+    "source_platform": "other",
+    "engagement": "Article by known builder; related discussions on X and forums",
+    "score": 68
+  },
+  {
+    "type": "ai_wrapper",
+    "what": "AI abs coach app (AbMaxx) generating solid revenue via subscriptions, verified on TrustMRR/RevenueCat.",
+    "why_us": "Example of niche AI fitness wrapper achieving real MRR; shows demand for specialized AI coaches.",
+    "revenue": "$29.2k MRR from 8k+ subs (Dec 2026), December already beating prior month",
+    "source_link": "https://theaireceipts.com/blog/",
+    "source_platform": "other",
+    "engagement": "Verified data on TrustMRR",
+    "score": 72
+  },
+  {
+    "type": "demand_gap",
+    "what": "Reliable, always-working Loom alternative (screen recording/sharing), preferably free for core features or open-source, with stable infrastructure. Cap.so addressing part of it but pain remains.",
+    "why_us": "Explicit request for tool that works every time; high engagement on related discussion.",
+    "revenue": "Competitors charge; opportunity for freemium or AI-enhanced version",
+    "source_link": "https://x.com/koerner__office/status/2133975407137607719",
+    "source_platform": "x",
+    "engagement": "Related post 50+ likes; Cap response with migration stories",
+    "score": 62
+  }
+]
